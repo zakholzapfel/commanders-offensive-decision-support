@@ -1,0 +1,601 @@
+opponent,opponent_name,scheduled_games,position,depth_chart_position,position_group,jersey_number,status,full_name,gsis_id,pfr_id,years_exp
+ARI,Arizona Cardinals,1,DL,DT,DEFENSIVE FRONT,95,ACT,Andrew Billings,00-0033066,BillAn00,10
+ARI,Arizona Cardinals,1,DL,NT,DEFENSIVE FRONT,,ACT,Damonic Williams,00-0041369,,0
+ARI,Arizona Cardinals,1,DL,DE,DEFENSIVE FRONT,55,ACT,Dante Stills,00-0038623,StilDa01,3
+ARI,Arizona Cardinals,1,DL,DT,DEFENSIVE FRONT,56,ACT,Darius Robinson,00-0039854,RobiDa01,2
+ARI,Arizona Cardinals,1,DL,DE,DEFENSIVE FRONT,92,ACT,Jonah Williams,00-0035944,WillJo10,6
+ARI,Arizona Cardinals,1,DL,DT,DEFENSIVE FRONT,94,RES,Kaleb Proctor,,,0
+ARI,Arizona Cardinals,1,DL,DE,DEFENSIVE FRONT,91,ACT,L.J. Collier,00-0035636,CollLJ00,7
+ARI,Arizona Cardinals,1,DL,NT,DEFENSIVE FRONT,79,ACT,PJ Mustipher,00-0038795,MustPJ00,3
+ARI,Arizona Cardinals,1,DL,NT,DEFENSIVE FRONT,51,ACT,Roy Lopez,00-0036568,LopeRo00,5
+ARI,Arizona Cardinals,1,DL,DT,DEFENSIVE FRONT,97,ACT,Walter Nolen,00-0040706,NoleWa00,1
+ARI,Arizona Cardinals,1,DL,DT,DEFENSIVE FRONT,90,ACT,Zachary Carter,00-0037804,CartZa00,4
+ARI,Arizona Cardinals,1,LB,ILB,LINEBACKER,53,ACT,Austin Keys,00-0040501,KeysAu00,1
+ARI,Arizona Cardinals,1,LB,OLB,LINEBACKER,9,ACT,BJ Ojulari,00-0039155,OjulBJ00,3
+ARI,Arizona Cardinals,1,LB,OLB,LINEBACKER,5,ACT,Baron Browning,00-0036995,BrowBa01,5
+ARI,Arizona Cardinals,1,LB,OLB,LINEBACKER,,ACT,Cameron Robertson,00-0041367,,0
+ARI,Arizona Cardinals,1,LB,ILB,LINEBACKER,50,ACT,Cody Simon,00-0040645,SimoCo01,1
+ARI,Arizona Cardinals,1,LB,OLB,LINEBACKER,54,ACT,Eku Leota,00-0038782,LeotEk00,3
+ARI,Arizona Cardinals,1,LB,OLB,LINEBACKER,41,ACT,Elliott Brown,00-0039956,,2
+ARI,Arizona Cardinals,1,LB,ILB,LINEBACKER,50,ACT,Jack Gibbens,00-0037596,GibbJa00,4
+ARI,Arizona Cardinals,1,LB,OLB,LINEBACKER,52,ACT,Jordan Burch,00-0040137,BurcJo00,1
+ARI,Arizona Cardinals,1,LB,OLB,LINEBACKER,10,ACT,Josh Sweat,00-0034381,SweaJo00,8
+ARI,Arizona Cardinals,1,LB,ILB,LINEBACKER,43,ACT,Karson Sharar,00-0041093,,0
+ARI,Arizona Cardinals,1,LB,ILB,LINEBACKER,1,ACT,Mack Wilson,00-0035144,WilsMa03,7
+ARI,Arizona Cardinals,1,LB,ILB,LINEBACKER,44,ACT,Owen Pappoe,00-0038600,PappOw00,3
+ARI,Arizona Cardinals,1,LB,ILB,LINEBACKER,,ACT,Stephen Dix,00-0041473,,0
+ARI,Arizona Cardinals,1,LB,OLB,LINEBACKER,25,ACT,Zaven Collins,00-0036933,CollZa00,5
+ARI,Arizona Cardinals,1,DB,FS,SECONDARY,27,ACT,Andrew Wingard,00-0035378,WingAn01,7
+ARI,Arizona Cardinals,1,DB,SS,SECONDARY,3,ACT,Budda Baker,00-0033890,BakeBu00,9
+ARI,Arizona Cardinals,1,DB,FS,SECONDARY,42,ACT,Dadrion Taylor-Demerson,00-0039864,TaylDa02,2
+ARI,Arizona Cardinals,1,DB,CB,SECONDARY,29,ACT,Denzel Burke,00-0040195,BurkDe01,1
+ARI,Arizona Cardinals,1,DB,CB,SECONDARY,,ACT,Elijah Culp,00-0041364,,0
+ARI,Arizona Cardinals,1,DB,CB,SECONDARY,28,ACT,Elijah Jones,00-0039823,JoneEl00,2
+ARI,Arizona Cardinals,1,DB,CB,SECONDARY,21,ACT,Garrett Williams,00-0039007,WillGa00,3
+ARI,Arizona Cardinals,1,DB,FS,SECONDARY,26,ACT,Isaiah Oliver,00-0034357,OlivIs00,8
+ARI,Arizona Cardinals,1,DB,CB,SECONDARY,39,ACT,Jaden Davis,00-0039416,DaviJa09,2
+ARI,Arizona Cardinals,1,DB,FS,SECONDARY,32,ACT,Joey Blount,00-0037141,BlouJo00,4
+ARI,Arizona Cardinals,1,DB,CB,SECONDARY,35,ACT,Kalen King,00-0039239,KingKa00,2
+ARI,Arizona Cardinals,1,DB,CB,SECONDARY,13,ACT,Kei'Trel Clark,00-0038984,ClarKe02,3
+ARI,Arizona Cardinals,1,DB,FS,SECONDARY,36,ACT,Kitan Crawford,00-0040230,CrawKi00,1
+ARI,Arizona Cardinals,1,DB,CB,SECONDARY,16,ACT,Max Melton,00-0039807,MeltMa00,2
+ARI,Arizona Cardinals,1,DB,CB,SECONDARY,23,ACT,Sean Murphy-Bunting,00-0035239,BuntSe00,7
+ARI,Arizona Cardinals,1,DB,CB,SECONDARY,24,ACT,Starling Thomas V,00-0038663,ThomSt01,3
+ARI,Arizona Cardinals,1,DB,CB,SECONDARY,2,ACT,Will Johnson,00-0040751,JohnWi02,1
+ARI,Arizona Cardinals,1,DB,SS,SECONDARY,,ACT,Wydett Williams,00-0041370,,0
+ATL,Atlanta Falcons,1,DL,DT,DEFENSIVE FRONT,98,ACT,Anterio Thompson,00-0041484,,0
+ATL,Atlanta Falcons,1,DL,DT,DEFENSIVE FRONT,54,ACT,Brandon Dorlus,00-0039859,DorlBr00,2
+ATL,Atlanta Falcons,1,DL,DE,DEFENSIVE FRONT,59,ACT,C.J. Nunnally,00-0041193,,0
+ATL,Atlanta Falcons,1,DL,DE,DEFENSIVE FRONT,99,ACT,Cameron Thomas,00-0037815,ThomCa03,4
+ATL,Atlanta Falcons,1,DL,DT,DEFENSIVE FRONT,79,ACT,Carlos Allen,00-0041184,,0
+ATL,Atlanta Falcons,1,DL,DT,DEFENSIVE FRONT,93,ACT,Chris Williams,00-0035857,WillCh08,6
+ATL,Atlanta Falcons,1,DL,DE,DEFENSIVE FRONT,90,ACT,Da'Shawn Hand,00-0034371,HandDa00,8
+ATL,Atlanta Falcons,1,DL,DT,DEFENSIVE FRONT,91,ACT,Elijah Garcia,00-0037051,GarcEl00,4
+ATL,Atlanta Falcons,1,DL,DT,DEFENSIVE FRONT,94,ACT,LaCale London,00-0036204,LondLa00,6
+ATL,Atlanta Falcons,1,DL,DT,DEFENSIVE FRONT,92,ACT,Maason Smith,00-0039889,SmitMa07,2
+ATL,Atlanta Falcons,1,DL,DT,DEFENSIVE FRONT,95,ACT,Ross Blacklock,00-0036289,BlacRo00,6
+ATL,Atlanta Falcons,1,DL,DE,DEFENSIVE FRONT,52,ACT,Samson Ebukam,00-0033945,EbukSa00,9
+ATL,Atlanta Falcons,1,DL,DT,DEFENSIVE FRONT,96,ACT,Zach Harrison,00-0038980,HarrZa00,3
+ATL,Atlanta Falcons,1,LB,OLB,LINEBACKER,51,ACT,Azeez Ojulari,00-0036552,OjulAz00,5
+ATL,Atlanta Falcons,1,LB,OLB,LINEBACKER,48,ACT,Bralen Trice,00-0039837,TricBr00,2
+ATL,Atlanta Falcons,1,LB,ILB,LINEBACKER,55,ACT,Channing Tindall,00-0037813,TindCh00,4
+ATL,Atlanta Falcons,1,LB,OLB,LINEBACKER,45,ACT,Christian Harris,00-0037823,HarrCh06,4
+ATL,Atlanta Falcons,1,LB,LB,LINEBACKER,42,ACT,Daveren Rayner,00-0041409,,0
+ATL,Atlanta Falcons,1,LB,OLB,LINEBACKER,50,ACT,DeAngelo Malone,00-0037808,MaloDe00,4
+ATL,Atlanta Falcons,1,LB,ILB,LINEBACKER,0,ACT,Divine Deablo,00-0036990,DeabDi00,5
+ATL,Atlanta Falcons,1,LB,LB,LINEBACKER,56,ACT,Harold Perkins,00-0041112,,0
+ATL,Atlanta Falcons,1,LB,ILB,LINEBACKER,40,ACT,JD Bertrand,00-0039370,BertJD00,2
+ATL,Atlanta Falcons,1,LB,OLB,LINEBACKER,11,ACT,Jalon Walker,00-0040577,WalkJa02,1
+ATL,Atlanta Falcons,1,LB,OLB,LINEBACKER,27,ACT,James Pearce Jr.,00-0040578,PearJa00,1
+ATL,Atlanta Falcons,1,LB,LB,LINEBACKER,53,ACT,Kendal Daniels,00-0041066,,0
+ATL,Atlanta Falcons,1,LB,ILB,LINEBACKER,43,ACT,Malik Verdon,00-0040554,,1
+ATL,Atlanta Falcons,1,LB,ILB,LINEBACKER,44,ACT,Troy Andersen,00-0037810,AndeTr00,4
+ATL,Atlanta Falcons,1,DB,CB,SECONDARY,24,ACT,A.J. Terrell,00-0036285,TerrAJ00,6
+ATL,Atlanta Falcons,1,DB,CB,SECONDARY,20,ACT,A.J. Woods,00-0039685,,2
+ATL,Atlanta Falcons,1,DB,CB,SECONDARY,12,ACT,Avieon Terrell,00-0041469,,0
+ATL,Atlanta Falcons,1,DB,CB,SECONDARY,33,ACT,Billy Bowman Jr.,00-0040156,BowmBi01,1
+ATL,Atlanta Falcons,1,DB,CB,SECONDARY,39,ACT,C.J. Henderson,00-0036281,HendCJ00,6
+ATL,Atlanta Falcons,1,DB,CB,SECONDARY,22,ACT,Clark Phillips III,00-0038568,PhilCl00,3
+ATL,Atlanta Falcons,1,DB,CB,SECONDARY,37,ACT,Cobee Bryant,00-0040546,BryaCo02,1
+ATL,Atlanta Falcons,1,DB,CB,SECONDARY,30,ACT,Darnay Holmes,00-0036394,HolmDa01,6
+ATL,Atlanta Falcons,1,DB,FS,SECONDARY,41,ACT,Darren Hall,00-0036956,HallDa03,5
+ATL,Atlanta Falcons,1,DB,SS,SECONDARY,23,ACT,DeMarcco Hellams,00-0038628,HellDe00,3
+ATL,Atlanta Falcons,1,DB,SS,SECONDARY,34,ACT,Jammie Robinson,00-0038587,RobiJa03,3
+ATL,Atlanta Falcons,1,DB,SS,SECONDARY,3,ACT,Jessie Bates,00-0034675,BateJe00,8
+ATL,Atlanta Falcons,1,DB,DB,SECONDARY,36,ACT,Malcolm DeWalt,00-0041188,,0
+ATL,Atlanta Falcons,1,DB,CB,SECONDARY,28,ACT,Mike Ford,00-0034639,FordMi01,8
+ATL,Atlanta Falcons,1,DB,CB,SECONDARY,21,ACT,Mike Hughes,00-0034843,HughMi00,8
+ATL,Atlanta Falcons,1,DB,CB,SECONDARY,35,ACT,Natrone Brooks,00-0038966,BrooNa01,3
+ATL,Atlanta Falcons,1,DB,SS,SECONDARY,29,ACT,Sydney Brown,00-0039002,BrowSy00,3
+ATL,Atlanta Falcons,1,DB,FS,SECONDARY,31,ACT,Xavier Watts,00-0040148,WattXa00,1
+CIN,Cincinnati Bengals,1,DL,DT,DEFENSIVE FRONT,92,ACT,B.J. Hill,00-0034800,HillB.00,8
+CIN,Cincinnati Bengals,1,DL,DE,DEFENSIVE FRONT,55,ACT,Cashius Howell,00-0041546,,0
+CIN,Cincinnati Bengals,1,DL,DE,DEFENSIVE FRONT,52,ACT,Cedric Johnson,00-0039752,JohnCe01,2
+CIN,Cincinnati Bengals,1,DL,NT,DEFENSIVE FRONT,97,ACT,Dexter Lawrence,00-0035683,LawrDe03,7
+CIN,Cincinnati Bengals,1,DL,DT,DEFENSIVE FRONT,95,ACT,Howard Cross III,00-0040369,CrosHo01,1
+CIN,Cincinnati Bengals,1,DL,DE,DEFENSIVE FRONT,51,ACT,Isaiah Foskey,00-0039143,FoskIs00,3
+CIN,Cincinnati Bengals,1,DL,DT,DEFENSIVE FRONT,93,ACT,Jonathan Allen,00-0033523,AlleJo01,9
+CIN,Cincinnati Bengals,1,DL,DT,DEFENSIVE FRONT,68,ACT,Jordan Jefferson,00-0039743,JeffJo01,2
+CIN,Cincinnati Bengals,1,DL,DT,DEFENSIVE FRONT,90,ACT,Kris Jenkins,00-0039908,JenkKr01,2
+CIN,Cincinnati Bengals,1,DL,DT,DEFENSIVE FRONT,96,ACT,Landon Robinson,00-0041118,,0
+CIN,Cincinnati Bengals,1,DL,DT,DEFENSIVE FRONT,91,ACT,McKinnley Jackson,00-0039354,JackMc00,2
+CIN,Cincinnati Bengals,1,DL,DE,DEFENSIVE FRONT,99,ACT,Myles Murphy,00-0038546,MurpMy00,3
+CIN,Cincinnati Bengals,1,DL,DE,DEFENSIVE FRONT,94,ACT,Shemar Stewart,00-0040756,StewSh00,1
+CIN,Cincinnati Bengals,1,DL,DT,DEFENSIVE FRONT,98,ACT,Tedarrell Slaton,00-0036642,SlatTe00,5
+CIN,Cincinnati Bengals,1,LB,OLB,LINEBACKER,56,ACT,Antwaun Powell-Ryland,00-0040018,PoweAn00,1
+CIN,Cincinnati Bengals,1,LB,MLB,LINEBACKER,49,ACT,Barrett Carter,00-0040157,CartBa00,1
+CIN,Cincinnati Bengals,1,LB,OLB,LINEBACKER,53,ACT,Boye Mafe,00-0038133,MafeBo00,4
+CIN,Cincinnati Bengals,1,LB,OLB,LINEBACKER,44,ACT,Demetrius Knight Jr.,00-0040738,KnigDe00,1
+CIN,Cincinnati Bengals,1,LB,LB,LINEBACKER,,ACT,Eric Gentry,00-0041243,,0
+CIN,Cincinnati Bengals,1,LB,LB,LINEBACKER,,ACT,Jack Dingle,00-0041242,,0
+CIN,Cincinnati Bengals,1,LB,OLB,LINEBACKER,43,ACT,Joe Giles-Harris,00-0035363,GileJo01,7
+CIN,Cincinnati Bengals,1,LB,MLB,LINEBACKER,45,ACT,Liam Anderson,00-0038429,,3
+CIN,Cincinnati Bengals,1,LB,OLB,LINEBACKER,42,ACT,Oren Burks,00-0034754,BurkOr00,8
+CIN,Cincinnati Bengals,1,LB,OLB,LINEBACKER,50,ACT,Shaka Heyward,00-0038890,HeywSh00,3
+CIN,Cincinnati Bengals,1,LB,ILB,LINEBACKER,54,ACT,Swayze Bozeman,00-0039313,BozeSw00,2
+CIN,Cincinnati Bengals,1,DB,CB,SECONDARY,21,ACT,Bralyn Lux,00-0040372,LuxxBr00,1
+CIN,Cincinnati Bengals,1,DB,FS,SECONDARY,6,ACT,Bryan Cook,00-0037193,CookBr02,4
+CIN,Cincinnati Bengals,1,DB,DB,SECONDARY,,ACT,Ceyair Wright,00-0041249,,0
+CIN,Cincinnati Bengals,1,DB,CB,SECONDARY,38,ACT,D.J. Ivey,00-0038642,IveyDJ00,3
+CIN,Cincinnati Bengals,1,DB,CB,SECONDARY,20,ACT,DJ Turner II,00-0038549,TurnDJ01,3
+CIN,Cincinnati Bengals,1,DB,FS,SECONDARY,33,ACT,Daijahn Anthony,00-0039414,AnthDa00,2
+CIN,Cincinnati Bengals,1,DB,CB,SECONDARY,23,ACT,Daxton Hill,00-0037743,HillDa04,4
+CIN,Cincinnati Bengals,1,DB,DB,SECONDARY,,ACT,Isaiah Nwokobia,00-0041389,,0
+CIN,Cincinnati Bengals,1,DB,CB,SECONDARY,26,ACT,Ja'Sir Taylor,00-0037307,TaylJa04,4
+CIN,Cincinnati Bengals,1,DB,CB,SECONDARY,35,ACT,Jalen Davis,00-0034446,DaviJa06,8
+CIN,Cincinnati Bengals,1,DB,CB,SECONDARY,40,ACT,Jalen Kimber,00-0040518,,1
+CIN,Cincinnati Bengals,1,DB,SS,SECONDARY,27,ACT,Jordan Battle,00-0038560,BattJo00,3
+CIN,Cincinnati Bengals,1,DB,CB,SECONDARY,28,ACT,Josh Newton,00-0039375,NewtJo00,2
+CIN,Cincinnati Bengals,1,DB,SS,SECONDARY,29,ACT,Kyle Dugger,00-0036231,DuggKy00,6
+CIN,Cincinnati Bengals,1,DB,SS,SECONDARY,37,ACT,PJ Jules,00-0039632,JulePJ00,2
+CIN,Cincinnati Bengals,1,DB,FS,SECONDARY,39,ACT,Russ Yeast,00-0037844,YeasRu00,4
+CIN,Cincinnati Bengals,1,DB,CB,SECONDARY,20,ACT,Tacario Davis,00-0041464,,0
+DAL,Dallas Cowboys,2,DL,DE,DEFENSIVE FRONT,96,E14,Adedayo Odeleye,00-0038144,,4
+DAL,Dallas Cowboys,2,DL,DT,DEFENSIVE FRONT,59,ACT,D.J. Withers,00-0040940,,0
+DAL,Dallas Cowboys,2,DL,DE,DEFENSIVE FRONT,6,ACT,Donovan Ezeiruaku,00-0040725,EzeiDo00,1
+DAL,Dallas Cowboys,2,DL,DE,DEFENSIVE FRONT,58,ACT,Isaiah Land,00-0038737,LandIs00,3
+DAL,Dallas Cowboys,2,DL,DE,DEFENSIVE FRONT,41,ACT,James Houston,00-0037310,HousJa01,4
+DAL,Dallas Cowboys,2,DL,DT,DEFENSIVE FRONT,93,ACT,Jay Toia,00-0040019,ToiaJa00,1
+DAL,Dallas Cowboys,2,DL,DE,DEFENSIVE FRONT,98,ACT,Jonathan Bullard,00-0033093,BullJo00,10
+DAL,Dallas Cowboys,2,DL,NT,DEFENSIVE FRONT,94,ACT,Kelvin Gilliam,00-0040933,,0
+DAL,Dallas Cowboys,2,DL,DT,DEFENSIVE FRONT,97,ACT,Kenny Clark,00-0033120,ClarKe01,10
+DAL,Dallas Cowboys,2,DL,DE,DEFENSIVE FRONT,99,ACT,L.T. Overton,00-0040880,,0
+DAL,Dallas Cowboys,2,DL,DE,DEFENSIVE FRONT,57,ACT,Malachi Lawrence,00-0041537,,0
+DAL,Dallas Cowboys,2,DL,DT,DEFENSIVE FRONT,91,ACT,Otito Ogbonnia,00-0037270,OgboOt00,4
+DAL,Dallas Cowboys,2,DL,DT,DEFENSIVE FRONT,92,ACT,Quinnen Williams,00-0035718,WillQu00,7
+DAL,Dallas Cowboys,2,DL,DE,DEFENSIVE FRONT,7,ACT,Rashan Gary,00-0034967,GaryRa00,7
+DAL,Dallas Cowboys,2,DL,DE,DEFENSIVE FRONT,54,ACT,Sam Williams,00-0037665,WillSa00,4
+DAL,Dallas Cowboys,2,DL,DT,DEFENSIVE FRONT,95,ACT,Tommy Dunn,00-0040931,,0
+DAL,Dallas Cowboys,2,DL,DE,DEFENSIVE FRONT,90,ACT,Tyrus Wheat,00-0038742,WheaTy02,3
+DAL,Dallas Cowboys,2,LB,MLB,LINEBACKER,42,ACT,Curtis Robinson,00-0036728,RobiCu00,5
+DAL,Dallas Cowboys,2,LB,OLB,LINEBACKER,0,ACT,DeMarvion Overshown,00-0038556,OverDe00,3
+DAL,Dallas Cowboys,2,LB,OLB,LINEBACKER,53,ACT,Dee Winters,00-0038625,WintDe00,3
+DAL,Dallas Cowboys,2,LB,LB,LINEBACKER,55,ACT,Jaishawn Barham,00-0040872,,0
+DAL,Dallas Cowboys,2,LB,MLB,LINEBACKER,45,ACT,Justin Barron,00-0040043,BarrJu00,1
+DAL,Dallas Cowboys,2,LB,LB,LINEBACKER,47,ACT,Langston Patterson,00-0040935,,0
+DAL,Dallas Cowboys,2,LB,OLB,LINEBACKER,35,ACT,Marist Liufau,00-0039352,LiufMa00,2
+DAL,Dallas Cowboys,2,LB,OLB,LINEBACKER,50,ACT,Shemar James,00-0040011,JameSh00,1
+DAL,Dallas Cowboys,2,DB,FS,SECONDARY,38,ACT,Alijah Clark,00-0040045,ClarAl01,1
+DAL,Dallas Cowboys,2,DB,CB,SECONDARY,21,ACT,Caelen Carson,00-0039387,CarsCa01,2
+DAL,Dallas Cowboys,2,DB,S,SECONDARY,13,ACT,Caleb Downs,00-0040865,,0
+DAL,Dallas Cowboys,2,DB,CB,SECONDARY,2,ACT,Cobie Durant,00-0037839,DuraDe01,4
+DAL,Dallas Cowboys,2,DB,CB,SECONDARY,36,ACT,Corey Ballentine,00-0035633,BallCo00,7
+DAL,Dallas Cowboys,2,DB,CB,SECONDARY,26,ACT,DaRon Bland,00-0037275,BlanDa00,4
+DAL,Dallas Cowboys,2,DB,CB,SECONDARY,15,ACT,Derion Kendrick,00-0037842,KendDe00,4
+DAL,Dallas Cowboys,2,DB,CB,SECONDARY,29,ACT,Devin Moore,00-0040875,,0
+DAL,Dallas Cowboys,2,DB,FS,SECONDARY,34,ACT,Jalen Thompson,00-0035705,ThomJa04,7
+DAL,Dallas Cowboys,2,DB,CB,SECONDARY,31,ACT,Josh Butler,00-0038348,ButlJo00,3
+DAL,Dallas Cowboys,2,DB,FS,SECONDARY,32,ACT,Julius Wood,00-0039532,WoodJu00,2
+DAL,Dallas Cowboys,2,DB,SS,SECONDARY,24,ACT,Malik Hooker,00-0033877,HookMa00,9
+DAL,Dallas Cowboys,2,DB,SS,SECONDARY,14,ACT,Markquese Bell,00-0037561,BellMa01,4
+DAL,Dallas Cowboys,2,DB,SS,SECONDARY,1,ACT,P.J. Locke,00-0035227,LockPJ00,7
+DAL,Dallas Cowboys,2,DB,CB,SECONDARY,27,ACT,Reddy Steward,00-0039465,StewRe00,2
+DAL,Dallas Cowboys,2,DB,CB,SECONDARY,28,ACT,Shavon Revel Jr.,00-0040008,ReveSh00,1
+DAL,Dallas Cowboys,2,DB,CB,SECONDARY,25,ACT,Trikweze Bridges,00-0040251,BridTr00,1
+DAL,Dallas Cowboys,2,DB,CB,SECONDARY,48,ACT,Zion Childress,00-0040044,ChilZi00,1
+HOU,Houston Texans,1,DL,DE,DEFENSIVE FRONT,55,ACT,Danielle Hunter,00-0031565,HuntDa01,11
+HOU,Houston Texans,1,DL,DE,DEFENSIVE FRONT,96,ACT,Dominic Bailey,00-0041302,,0
+HOU,Houston Texans,1,DL,DE,DEFENSIVE FRONT,97,ACT,Dominique Robinson,00-0037082,RobiDo00,4
+HOU,Houston Texans,1,DL,DE,DEFENSIVE FRONT,92,ACT,Dylan Horton,00-0039009,HortDy00,3
+HOU,Houston Texans,1,DL,DT,DEFENSIVE FRONT,53,ACT,Junior Tafuna,00-0040414,,1
+HOU,Houston Texans,1,DL,DT,DEFENSIVE FRONT,93,ACT,Kayden McDonald,00-0041440,,0
+HOU,Houston Texans,1,DL,DT,DEFENSIVE FRONT,58,ACT,Kyonte Hamilton,00-0040229,HamiKy01,1
+HOU,Houston Texans,1,DL,DE,DEFENSIVE FRONT,90,ACT,Logan Hall,00-0038127,HallLo00,4
+HOU,Houston Texans,1,DL,DT,DEFENSIVE FRONT,91,ACT,Naquan Jones,00-0036695,JoneNa01,5
+HOU,Houston Texans,1,DL,DE,DEFENSIVE FRONT,94,ACT,Sabastian Harsh,00-0041305,,0
+HOU,Houston Texans,1,DL,DT,DEFENSIVE FRONT,98,ACT,Sheldon Rankins,00-0032759,RankSh00,10
+HOU,Houston Texans,1,DL,DE,DEFENSIVE FRONT,50,ACT,Solomon Byrd,00-0039427,ByrdSo00,2
+HOU,Houston Texans,1,DL,DT,DEFENSIVE FRONT,72,ACT,Tommy Togiai,00-0036883,TogiTo00,5
+HOU,Houston Texans,1,DL,DE,DEFENSIVE FRONT,51,ACT,Will Anderson Jr.,00-0039108,AndeWi01,3
+HOU,Houston Texans,1,LB,LB,LINEBACKER,59,ACT,Aiden Fisher,00-0041449,,0
+HOU,Houston Texans,1,LB,OLB,LINEBACKER,95,ACT,Ali Gaye,00-0038724,GayeAl01,3
+HOU,Houston Texans,1,LB,MLB,LINEBACKER,0,ACT,Azeez Al-Shaair,00-0035166,AlShAz00,7
+HOU,Houston Texans,1,LB,MLB,LINEBACKER,45,ACT,E.J. Speed,00-0034987,SpeeEJ00,7
+HOU,Houston Texans,1,LB,OLB,LINEBACKER,39,ACT,Henry To'oTo'o,00-0038599,TooTHe00,3
+HOU,Houston Texans,1,LB,ILB,LINEBACKER,33,ACT,Jacob Hummel,00-0037633,HummJa00,4
+HOU,Houston Texans,1,LB,OLB,LINEBACKER,35,ACT,Jake Hansen,00-0037457,HansJa01,4
+HOU,Houston Texans,1,LB,MLB,LINEBACKER,56,ACT,Jamal Hill,00-0039395,HillJa02,2
+HOU,Houston Texans,1,LB,LB,LINEBACKER,57,ACT,K.C. Ossai,00-0040413,,1
+HOU,Houston Texans,1,LB,ILB,LINEBACKER,14,ACT,Marte Mapu,00-0039054,MapuMa00,3
+HOU,Houston Texans,1,LB,LB,LINEBACKER,30,ACT,Wade Woodaz,00-0041465,,0
+HOU,Houston Texans,1,LB,OLB,LINEBACKER,52,RES,Xavier Thomas,00-0039367,ThomXa01,2
+HOU,Houston Texans,1,DB,CB,SECONDARY,34,RES,Ajani Carter,00-0040770,,1
+HOU,Houston Texans,1,DB,CB,SECONDARY,28,ACT,Alijah Huzzie,00-0040411,HuzzAl00,1
+HOU,Houston Texans,1,DB,CB,SECONDARY,17,ACT,Brandon Codrington,00-0039333,CodrBr00,2
+HOU,Houston Texans,1,DB,FS,SECONDARY,2,ACT,Calen Bullock,00-0039838,BullCa00,2
+HOU,Houston Texans,1,DB,DB,SECONDARY,37,ACT,Collin Wright,00-0041313,,0
+HOU,Houston Texans,1,DB,CB,SECONDARY,24,ACT,Derek Stingley Jr.,00-0037237,StinDe00,4
+HOU,Houston Texans,1,DB,CB,SECONDARY,20,ACT,Ja'Marcus Ingram,00-0037661,IngrJa00,4
+HOU,Houston Texans,1,DB,FS,SECONDARY,5,ACT,Jalen Pitre,00-0037246,PitrJa00,4
+HOU,Houston Texans,1,DB,SS,SECONDARY,23,ACT,Jaylen Reed,00-0040204,ReedJa04,1
+HOU,Houston Texans,1,DB,CB,SECONDARY,22,ACT,Jaylin Smith,00-0040149,SmitJa11,1
+HOU,Houston Texans,1,DB,SS,SECONDARY,32,ACT,Kaevon Merriweather,00-0038823,MerrKa00,3
+HOU,Houston Texans,1,DB,CB,SECONDARY,3,ACT,Kamari Lassiter,00-0039343,LassKa00,2
+HOU,Houston Texans,1,DB,S,SECONDARY,27,ACT,Kamari Ramsey,00-0041466,,0
+HOU,Houston Texans,1,DB,FS,SECONDARY,29,ACT,M.J. Stewart,00-0034355,StewM.00,8
+HOU,Houston Texans,1,DB,FS,SECONDARY,6,ACT,Reed Blankenship,00-0037130,BlanRe00,4
+HOU,Houston Texans,1,DB,DB,SECONDARY,41,ACT,Stephen Hall,00-0041304,,0
+HOU,Houston Texans,1,DB,CB,SECONDARY,11,ACT,Tremon Smith,00-0034278,SmitTr04,8
+IND,Indianapolis Colts,1,DL,DT,DEFENSIVE FRONT,95,ACT,Adetomiwa Adebawore,00-0039031,AdebAd00,3
+IND,Indianapolis Colts,1,DL,DE,DEFENSIVE FRONT,98,ACT,Arden Key,00-0034825,KeyxAr00,8
+IND,Indianapolis Colts,1,DL,DE,DEFENSIVE FRONT,55,ACT,Caden Curry,00-0041111,,0
+IND,Indianapolis Colts,1,DL,DT,DEFENSIVE FRONT,64,ACT,Cameron Ball,00-0041225,,0
+IND,Indianapolis Colts,1,DL,DT,DEFENSIVE FRONT,96,ACT,Colby Wooden,00-0038387,WoodCo01,3
+IND,Indianapolis Colts,1,DL,DT,DEFENSIVE FRONT,99,ACT,DeForest Buckner,00-0032378,BuckDe00,10
+IND,Indianapolis Colts,1,DL,DT,DEFENSIVE FRONT,92,ACT,Derrick Nnadi,00-0034818,NnadDe00,8
+IND,Indianapolis Colts,1,DL,DE,DEFENSIVE FRONT,74,ACT,Durell Nchami,00-0039207,NchaDu00,3
+IND,Indianapolis Colts,1,DL,DE,DEFENSIVE FRONT,52,ACT,George Gumbs,00-0041080,,0
+IND,Indianapolis Colts,1,DL,DT,DEFENSIVE FRONT,90,ACT,Grover Stewart,00-0033952,StewGr00,9
+IND,Indianapolis Colts,1,DL,DE,DEFENSIVE FRONT,91,ACT,JT Tuimoloau,00-0040744,TuimJT00,1
+IND,Indianapolis Colts,1,DL,DT,DEFENSIVE FRONT,94,ACT,Jerry Tillery,00-0035674,TillJe00,7
+IND,Indianapolis Colts,1,DL,DE,DEFENSIVE FRONT,97,ACT,Laiatu Latu,00-0039340,LatuLa00,2
+IND,Indianapolis Colts,1,DL,DE,DEFENSIVE FRONT,72,ACT,Micheal Clemons,00-0038107,ClemMi03,4
+IND,Indianapolis Colts,1,DL,DE,DEFENSIVE FRONT,54,ACT,Mitchell Melton,00-0041230,,0
+IND,Indianapolis Colts,1,DL,DT,DEFENSIVE FRONT,93,ACT,Tim Smith,00-0040207,SmitTi02,1
+IND,Indianapolis Colts,1,LB,ILB,LINEBACKER,51,ACT,Akeem Davis-Gaither,00-0036298,DaviAk01,6
+IND,Indianapolis Colts,1,LB,MLB,LINEBACKER,58,ACT,Austin Ajiake,00-0039178,AjiaAu00,3
+IND,Indianapolis Colts,1,LB,LB,LINEBACKER,50,ACT,Bryce Boettcher,00-0041518,,0
+IND,Indianapolis Colts,1,LB,LB,LINEBACKER,53,ACT,C.J. Allen,00-0041039,,0
+IND,Indianapolis Colts,1,LB,LB,LINEBACKER,48,ACT,Devin Veresuk,00-0040787,,0
+IND,Indianapolis Colts,1,LB,MLB,LINEBACKER,57,ACT,Jaylon Carlies,00-0039377,CarlJa01,2
+IND,Indianapolis Colts,1,LB,LB,LINEBACKER,44,ACT,Tahj Chambers,00-0041227,,0
+IND,Indianapolis Colts,1,LB,LB,LINEBACKER,47,ACT,West Weeks,00-0041236,,0
+IND,Indianapolis Colts,1,DB,SS,SECONDARY,25,ACT,A.J. Haulcy,00-0041043,,0
+IND,Indianapolis Colts,1,DB,DB,SECONDARY,31,ACT,Austin Brown,00-0041226,,0
+IND,Indianapolis Colts,1,DB,CB,SECONDARY,26,ACT,Cam Taylor-Britt,00-0037753,TaylCa01,4
+IND,Indianapolis Colts,1,DB,CB,SECONDARY,43,ACT,Cameron Mitchell,00-0038585,MitcCa01,3
+IND,Indianapolis Colts,1,DB,FS,SECONDARY,0,ACT,Camryn Bynum,00-0036629,BynuCa00,5
+IND,Indianapolis Colts,1,DB,CB,SECONDARY,7,ACT,Charvarius Ward,00-0034573,WardCh01,8
+IND,Indianapolis Colts,1,DB,SS,SECONDARY,32,ACT,Daniel Scott,00-0038392,ScotDa03,3
+IND,Indianapolis Colts,1,DB,SS,SECONDARY,30,ACT,Hunter Wohler,00-0040235,WohlHu00,1
+IND,Indianapolis Colts,1,DB,DB,SECONDARY,42,ACT,Jai'Onte' McMillan,00-0041514,,0
+IND,Indianapolis Colts,1,DB,CB,SECONDARY,40,ACT,Jaylon Jones,00-0038407,JoneJa13,3
+IND,Indianapolis Colts,1,DB,CB,SECONDARY,35,ACT,Johnathan Edwards,00-0040347,EdwaJo00,1
+IND,Indianapolis Colts,1,DB,SS,SECONDARY,38,ACT,Jonathan Owens,00-0034485,OwenJo01,8
+IND,Indianapolis Colts,1,DB,FS,SECONDARY,33,ACT,Juanyeh Thomas,00-0037578,ThomJu03,4
+IND,Indianapolis Colts,1,DB,CB,SECONDARY,27,ACT,Justin Walley,00-0040139,WallJu00,1
+IND,Indianapolis Colts,1,DB,CB,SECONDARY,29,ACT,Mekhi Blackmon,00-0038565,BlacMe00,3
+IND,Indianapolis Colts,1,DB,DB,SECONDARY,39,ACT,Rob Carter,00-0040790,,0
+IND,Indianapolis Colts,1,DB,CB,SECONDARY,1,ACT,Sauce Gardner,00-0037190,GardSa00,4
+IND,Indianapolis Colts,1,DB,FS,SECONDARY,41,ACT,Trey Washington,00-0040357,WashTr00,1
+JAX,Jacksonville Jaguars,1,DL,DT,DEFENSIVE FRONT,98,ACT,Albert Regis,00-0041045,,0
+JAX,Jacksonville Jaguars,1,DL,DT,DEFENSIVE FRONT,91,ACT,Arik Armstead,00-0032164,ArmsAr01,11
+JAX,Jacksonville Jaguars,1,DL,DE,DEFENSIVE FRONT,95,ACT,BJ Green II,00-0040329,GreeBJ00,1
+JAX,Jacksonville Jaguars,1,DL,DE,DEFENSIVE FRONT,57,ACT,Bryan Thomas,00-0041218,,0
+JAX,Jacksonville Jaguars,1,DL,DT,DEFENSIVE FRONT,52,ACT,DaVon Hamilton,00-0036262,HamiDa02,6
+JAX,Jacksonville Jaguars,1,DL,DE,DEFENSIVE FRONT,92,ACT,Danny Striggow,00-0040342,StriDa01,1
+JAX,Jacksonville Jaguars,1,DL,DT,DEFENSIVE FRONT,96,ACT,Jalen Hunt,00-0041211,,0
+JAX,Jacksonville Jaguars,1,DL,DE,DEFENSIVE FRONT,41,ACT,Josh Hines-Allen,00-0035642,AlleJo03,7
+JAX,Jacksonville Jaguars,1,DL,DT,DEFENSIVE FRONT,97,ACT,Keivie Rose,00-0040338,,1
+JAX,Jacksonville Jaguars,1,DL,DT,DEFENSIVE FRONT,93,ACT,Matt Dickerson,00-0034657,DickMa00,8
+JAX,Jacksonville Jaguars,1,DL,DE,DEFENSIVE FRONT,59,ACT,Quindarius Dunnigan,00-0041209,,0
+JAX,Jacksonville Jaguars,1,DL,DT,DEFENSIVE FRONT,76,ACT,Quinton Bohanna,00-0036649,BohaQu00,5
+JAX,Jacksonville Jaguars,1,DL,DT,DEFENSIVE FRONT,99,ACT,Ruke Orhorhoro,00-0039733,OrhoRu00,2
+JAX,Jacksonville Jaguars,1,DL,DT,DEFENSIVE FRONT,94,ACT,T.J. Bollers,00-0041204,,0
+JAX,Jacksonville Jaguars,1,DL,DE,DEFENSIVE FRONT,44,ACT,Travon Walker,00-0037235,WalkTr03,4
+JAX,Jacksonville Jaguars,1,DL,DE,DEFENSIVE FRONT,90,ACT,Wesley Williams,00-0041059,,0
+JAX,Jacksonville Jaguars,1,DL,DE,DEFENSIVE FRONT,58,ACT,Zach Durfee,00-0041122,,0
+JAX,Jacksonville Jaguars,1,LB,MLB,LINEBACKER,50,ACT,Branson Combs,00-0040326,CombBr00,1
+JAX,Jacksonville Jaguars,1,LB,OLB,LINEBACKER,47,ACT,Dennis Gardeck,00-0034473,GardDe01,8
+JAX,Jacksonville Jaguars,1,LB,OLB,LINEBACKER,23,ACT,Foye Oluokun,00-0034413,OluoFo00,8
+JAX,Jacksonville Jaguars,1,LB,OLB,LINEBACKER,54,ACT,Jack Kiser,00-0040723,KiseJa00,1
+JAX,Jacksonville Jaguars,1,LB,OLB,LINEBACKER,35,ACT,Jalen McLeod,00-0040209,McLeJa00,1
+JAX,Jacksonville Jaguars,1,LB,LB,LINEBACKER,53,ACT,Parker Hughes,00-0041127,,0
+JAX,Jacksonville Jaguars,1,LB,MLB,LINEBACKER,51,ACT,Ventrell Miller,00-0038570,MillVe00,3
+JAX,Jacksonville Jaguars,1,LB,OLB,LINEBACKER,56,ACT,Yasir Abdullah,00-0038580,AbduYa00,3
+JAX,Jacksonville Jaguars,1,DB,SS,SECONDARY,6,ACT,Antonio Johnson,00-0038596,JohnAn07,3
+JAX,Jacksonville Jaguars,1,DB,FS,SECONDARY,27,ACT,Caleb Ransaw,00-0040145,RansCa00,1
+JAX,Jacksonville Jaguars,1,DB,FS,SECONDARY,42,ACT,Cam'Ron Silmon-Craig,00-0040339,SilmCa00,1
+JAX,Jacksonville Jaguars,1,DB,CB,SECONDARY,21,ACT,Christian Braswell,00-0038616,BrasCh00,3
+JAX,Jacksonville Jaguars,1,DB,CB,SECONDARY,23,ACT,Dane Jackson,00-0036166,JackDa02,6
+JAX,Jacksonville Jaguars,1,DB,DB,SECONDARY,36,ACT,Devin Neal,00-0041213,,0
+JAX,Jacksonville Jaguars,1,DB,DB,SECONDARY,40,ACT,Devon Marshall,00-0041212,,0
+JAX,Jacksonville Jaguars,1,DB,SS,SECONDARY,29,ACT,Eric Murray,00-0033038,MurrEr00,10
+JAX,Jacksonville Jaguars,1,DB,CB,SECONDARY,37,ACT,Jabbar Muhammad,00-0040336,,1
+JAX,Jacksonville Jaguars,1,DB,FS,SECONDARY,22,ACT,Jalen Huskey,00-0041055,,0
+JAX,Jacksonville Jaguars,1,DB,CB,SECONDARY,4,ACT,Jarrian Jones,00-0039353,JoneJa14,2
+JAX,Jacksonville Jaguars,1,DB,CB,SECONDARY,2,ACT,Jourdan Lewis,00-0033928,LewiJo01,9
+JAX,Jacksonville Jaguars,1,DB,CB,SECONDARY,32,RES,Keith Taylor,00-0036561,TaylKe03,5
+JAX,Jacksonville Jaguars,1,DB,CB,SECONDARY,31,ACT,Keni-H Lovely,00-0039475,,2
+JAX,Jacksonville Jaguars,1,DB,CB,SECONDARY,1,ACT,Montaric Brown,00-0037313,BrowMo00,4
+JAX,Jacksonville Jaguars,1,DB,DB,SECONDARY,26,ACT,Preston Hodge,00-0041210,,0
+JAX,Jacksonville Jaguars,1,DB,SS,SECONDARY,25,ACT,Rayuan Lane III,00-0040213,LaneRa00,1
+JAX,Jacksonville Jaguars,1,DB,SS,SECONDARY,34,ACT,Trevian Thomas,00-0040295,ThomTr04,1
+LA,Los Angeles Rams,1,DL,DT,DEFENSIVE FRONT,93,ACT,Bill Norton,00-0040595,,1
+LA,Los Angeles Rams,1,DL,DE,DEFENSIVE FRONT,55,ACT,Braden Fiske,00-0039734,FiskBr00,2
+LA,Los Angeles Rams,1,DL,DE,DEFENSIVE FRONT,94,ACT,Desjuan Johnson,00-0039061,JohnDe08,3
+LA,Los Angeles Rams,1,DL,DT,DEFENSIVE FRONT,98,ACT,Jaxson Moi,00-0041428,,0
+LA,Los Angeles Rams,1,DL,DT,DEFENSIVE FRONT,91,ACT,Kobie Turner,00-0039138,TurnKo00,3
+LA,Los Angeles Rams,1,DL,DE,DEFENSIVE FRONT,52,ACT,Larrell Murchison,00-0036237,MurcLa00,6
+LA,Los Angeles Rams,1,DL,DE,DEFENSIVE FRONT,95,ACT,Myles Garrett,00-0033868,GarrMy00,9
+LA,Los Angeles Rams,1,DL,DT,DEFENSIVE FRONT,62,ACT,Payton Zdroik,00-0041423,,0
+LA,Los Angeles Rams,1,DL,NT,DEFENSIVE FRONT,97,ACT,Poona Ford,00-0034234,FordPo00,8
+LA,Los Angeles Rams,1,DL,DT,DEFENSIVE FRONT,96,ACT,Tim Keenan,00-0041534,,0
+LA,Los Angeles Rams,1,DL,NT,DEFENSIVE FRONT,57,ACT,Ty Hamilton,00-0040585,HamiTy00,1
+LA,Los Angeles Rams,1,DL,DT,DEFENSIVE FRONT,90,ACT,Tyler Davis,00-0039749,DaviTy05,2
+LA,Los Angeles Rams,1,DL,DE,DEFENSIVE FRONT,47,ACT,Wesley Bailey,00-0041404,,0
+LA,Los Angeles Rams,1,LB,OLB,LINEBACKER,0,ACT,Byron Young,00-0039137,YounBy01,3
+LA,Los Angeles Rams,1,LB,LB,LINEBACKER,59,ACT,Darryl Peterson,00-0041421,,0
+LA,Los Angeles Rams,1,LB,LB,LINEBACKER,51,RES,Eddie Walls,00-0041429,,0
+LA,Los Angeles Rams,1,LB,ILB,LINEBACKER,58,ACT,Elias Neal,00-0039775,NealEl00,2
+LA,Los Angeles Rams,1,LB,OLB,LINEBACKER,44,ACT,Grant Stuard,00-0036672,StuaGr00,5
+LA,Los Angeles Rams,1,LB,OLB,LINEBACKER,10,ACT,Josaiah Stewart,00-0040580,StewJo03,1
+LA,Los Angeles Rams,1,LB,OLB,LINEBACKER,11,ACT,Keir Thomas,00-0037057,ThomKe04,4
+LA,Los Angeles Rams,1,LB,ILB,LINEBACKER,53,ACT,Nate Landman,00-0037587,LandNa01,4
+LA,Los Angeles Rams,1,LB,LB,LINEBACKER,54,ACT,Nikhai Hill-Green,00-0041419,,0
+LA,Los Angeles Rams,1,LB,ILB,LINEBACKER,48,ACT,Omar Speights,00-0039774,SpeiOm00,2
+LA,Los Angeles Rams,1,LB,ILB,LINEBACKER,56,ACT,Shaun Dolac,00-0040613,DolaSh00,1
+LA,Los Angeles Rams,1,LB,OLB,LINEBACKER,45,ACT,Tomon Fox,00-0037447,FoxxTo00,4
+LA,Los Angeles Rams,1,DB,DB,SECONDARY,31,ACT,Al'zillion Hamilton,00-0041417,,0
+LA,Los Angeles Rams,1,DB,CB,SECONDARY,36,ACT,Alex Johnson,00-0039506,,2
+LA,Los Angeles Rams,1,DB,CB,SECONDARY,21,ACT,Cam Lampkin,00-0039780,LampCa00,2
+LA,Los Angeles Rams,1,DB,DB,SECONDARY,26,ACT,Drey Norwood,00-0041420,,0
+LA,Los Angeles Rams,1,DB,CB,SECONDARY,1,ACT,Emmanuel Forbes,00-0039151,ForbEm00,3
+LA,Los Angeles Rams,1,DB,SS,SECONDARY,2,ACT,Jaylen McCollough,00-0039776,McCoJa02,2
+LA,Los Angeles Rams,1,DB,CB,SECONDARY,35,ACT,Jaylen Watson,00-0037195,WatsJa02,4
+LA,Los Angeles Rams,1,DB,CB,SECONDARY,30,ACT,Josh Wallace,00-0039772,WallJo00,2
+LA,Los Angeles Rams,1,DB,SS,SECONDARY,3,ACT,Kam Curl,00-0036349,CurlKa00,6
+LA,Los Angeles Rams,1,DB,FS,SECONDARY,5,ACT,Kamren Kinchens,00-0039834,KincKa00,2
+LA,Los Angeles Rams,1,DB,FS,SECONDARY,43,ACT,Nate Valcarcel,00-0040600,,1
+LA,Los Angeles Rams,1,DB,DB,SECONDARY,45,ACT,Nick Andersen,00-0041413,,0
+LA,Los Angeles Rams,1,DB,DB,SECONDARY,25,ACT,Nyzier Fourqurean,00-0041416,,0
+LA,Los Angeles Rams,1,DB,FS,SECONDARY,37,ACT,Quentin Lake,00-0037841,LakeQu00,4
+LA,Los Angeles Rams,1,DB,SS,SECONDARY,34,ACT,Tanner Ingle,00-0038366,InglTa00,3
+LA,Los Angeles Rams,1,DB,CB,SECONDARY,22,ACT,Trent McDuffie,00-0037191,McDuTr00,4
+MIN,Minnesota Vikings,1,DL,DE,DEFENSIVE FRONT,56,ACT,Arden Walker,00-0041355,,0
+MIN,Minnesota Vikings,1,DL,DE,DEFENSIVE FRONT,95,ACT,Caleb Banks,00-0041033,,0
+MIN,Minnesota Vikings,1,DL,NT,DEFENSIVE FRONT,97,ACT,Domonique Orange,00-0041046,,0
+MIN,Minnesota Vikings,1,DL,DT,DEFENSIVE FRONT,99,ACT,Elijah Williams,00-0040624,WillEl00,1
+MIN,Minnesota Vikings,1,DL,DT,DEFENSIVE FRONT,93,ACT,Eric Johnson,00-0037269,JohnEr01,4
+MIN,Minnesota Vikings,1,DL,DT,DEFENSIVE FRONT,69,ACT,Isaiahh Loudermilk,00-0036843,LoudIs00,5
+MIN,Minnesota Vikings,1,DL,DE,DEFENSIVE FRONT,61,ACT,Jalen Redmond,00-0038778,RedmJa01,3
+MIN,Minnesota Vikings,1,DL,NT,DEFENSIVE FRONT,50,ACT,Levi Drake Rodriguez,00-0039421,RodrLe00,2
+MIN,Minnesota Vikings,1,DL,DT,DEFENSIVE FRONT,96,ACT,Monkell Goodwine,00-0041345,,0
+MIN,Minnesota Vikings,1,DL,DE,DEFENSIVE FRONT,91,ACT,Smith Vilbert,00-0041432,,0
+MIN,Minnesota Vikings,1,DL,NT,DEFENSIVE FRONT,94,ACT,Taki Taimani,00-0039720,TaimTa00,2
+MIN,Minnesota Vikings,1,DL,DE,DEFENSIVE FRONT,90,ACT,Tyrion Ingram-Dawkins,00-0040173,IngrTy00,1
+MIN,Minnesota Vikings,1,LB,OLB,LINEBACKER,43,ACT,Andrew Van Ginkel,00-0035272,VanGAn00,7
+MIN,Minnesota Vikings,1,LB,LB,LINEBACKER,59,ACT,Bangally Kamara,00-0041431,,0
+MIN,Minnesota Vikings,1,LB,ILB,LINEBACKER,51,ACT,Blake Cashman,00-0035276,CashBl00,7
+MIN,Minnesota Vikings,1,LB,OLB,LINEBACKER,98,ACT,Bo Richter,00-0039718,RichBo01,2
+MIN,Minnesota Vikings,1,LB,LB,LINEBACKER,49,ACT,Cam'Ron Stewart,00-0041353,,0
+MIN,Minnesota Vikings,1,LB,OLB,LINEBACKER,32,ACT,Chaz Chambliss,00-0040496,ChamCh01,1
+MIN,Minnesota Vikings,1,LB,OLB,LINEBACKER,15,ACT,Dallas Turner,00-0039924,TurnDa01,2
+MIN,Minnesota Vikings,1,LB,ILB,LINEBACKER,55,ACT,Eric Wilson,00-0033336,WilsEr00,9
+MIN,Minnesota Vikings,1,LB,ILB,LINEBACKER,0,ACT,Ivan Pace Jr.,00-0038807,PaceIv00,3
+MIN,Minnesota Vikings,1,LB,LB,LINEBACKER,48,ACT,Jacob Roberts,00-0040786,,0
+MIN,Minnesota Vikings,1,LB,LB,LINEBACKER,41,ACT,Jake Golday,00-0041495,,0
+MIN,Minnesota Vikings,1,LB,ILB,LINEBACKER,52,ACT,Josh Ross,00-0037184,RossJo01,4
+MIN,Minnesota Vikings,1,LB,LB,LINEBACKER,57,ACT,Keli Lawson,00-0041347,,0
+MIN,Minnesota Vikings,1,LB,OLB,LINEBACKER,96,ACT,Tyler Batty,00-0040492,BattTy00,1
+MIN,Minnesota Vikings,1,DB,CB,SECONDARY,7,ACT,Byron Murphy,00-0035236,MurpBy00,7
+MIN,Minnesota Vikings,1,DB,CB,SECONDARY,20,ACT,Charles Demmings,00-0041083,,0
+MIN,Minnesota Vikings,1,DB,DB,SECONDARY,28,ACT,Da'Veawn Armstead,00-0041341,,0
+MIN,Minnesota Vikings,1,DB,CB,SECONDARY,6,ACT,Dwight McGlothern,00-0039714,McGlDw00,2
+MIN,Minnesota Vikings,1,DB,CB,SECONDARY,2,ACT,Isaiah Rodgers,00-0036222,RodgIs00,6
+MIN,Minnesota Vikings,1,DB,DB,SECONDARY,39,ACT,Jacob Thomas,00-0041354,,0
+MIN,Minnesota Vikings,1,DB,SS,SECONDARY,8,ACT,Jakobe Thomas,00-0041054,,0
+MIN,Minnesota Vikings,1,DB,CB,SECONDARY,23,ACT,James Pierre,00-0035795,PierJa01,6
+MIN,Minnesota Vikings,1,DB,SS,SECONDARY,24,ACT,Jay Ward,00-0038578,WardJa00,3
+MIN,Minnesota Vikings,1,DB,SS,SECONDARY,44,ACT,Josh Metellus,00-0036348,MeteJo00,6
+MIN,Minnesota Vikings,1,DB,FS,SECONDARY,25,ACT,Kahlef Hailassie,00-0038523,HailKa00,3
+MIN,Minnesota Vikings,1,DB,DB,SECONDARY,29,ACT,Marcus Allen,00-0041340,,0
+MIN,Minnesota Vikings,1,DB,FS,SECONDARY,37,ACT,Tavierre Thomas,00-0034488,ThomTa01,8
+MIN,Minnesota Vikings,1,DB,FS,SECONDARY,26,ACT,Theo Jackson,00-0037301,JackTh00,4
+MIN,Minnesota Vikings,1,DB,DB,SECONDARY,28,ACT,Tyreek Chappell,00-0041344,,0
+MIN,Minnesota Vikings,1,DB,CB,SECONDARY,34,ACT,Zemaiah Vaughn,00-0040507,VaugZe00,1
+NYG,New York Giants,2,DL,DT,DEFENSIVE FRONT,66,ACT,Anquin Barnes,00-0041140,,0
+NYG,New York Giants,2,DL,DT,DEFENSIVE FRONT,68,ACT,Ben Barten,00-0041141,,0
+NYG,New York Giants,2,DL,DT,DEFENSIVE FRONT,97,ACT,Bobby Jamison-Travis,00-0041095,,0
+NYG,New York Giants,2,DL,DE,DEFENSIVE FRONT,57,ACT,Chauncey Golston,00-0036982,GolsCh00,5
+NYG,New York Giants,2,DL,NT,DEFENSIVE FRONT,98,ACT,DJ Reader,00-0032424,ReadD.00,10
+NYG,New York Giants,2,DL,DT,DEFENSIVE FRONT,91,ACT,Darius Alexander,00-0040694,AlexDa01,1
+NYG,New York Giants,2,DL,NT,DEFENSIVE FRONT,94,ACT,Josh Tupou,00-0033347,TupoJo00,9
+NYG,New York Giants,2,DL,DE,DEFENSIVE FRONT,54,ACT,Khalid Kareem,00-0036341,KareKh00,6
+NYG,New York Giants,2,DL,DT,DEFENSIVE FRONT,90,ACT,Leki Fotu,00-0036371,FotuLe00,6
+NYG,New York Giants,2,DL,DT,DEFENSIVE FRONT,95,ACT,Roy Robertson-Harris,00-0032667,RobeRo00,10
+NYG,New York Giants,2,DL,DT,DEFENSIVE FRONT,99,ACT,Sam Roberts,00-0037298,RobeSa00,4
+NYG,New York Giants,2,DL,DT,DEFENSIVE FRONT,93,ACT,Shelby Harris,00-0031270,HarrSh00,12
+NYG,New York Giants,2,DL,DT,DEFENSIVE FRONT,96,ACT,Zacch Pickens,00-0038937,PickZa00,3
+NYG,New York Giants,2,LB,OLB,LINEBACKER,3,ACT,Abdul Carter,00-0040677,CartAb00,1
+NYG,New York Giants,2,LB,LB,LINEBACKER,52,ACT,Arvell Reese,00-0041509,,0
+NYG,New York Giants,2,LB,OLB,LINEBACKER,0,ACT,Brian Burns,00-0035713,BurnBr00,7
+NYG,New York Giants,2,LB,OLB,LINEBACKER,33,ACT,Caleb Murphy,00-0038851,MurpCa00,3
+NYG,New York Giants,2,LB,OLB,LINEBACKER,47,ACT,Cam Jones,00-0038513,JoneCa04,3
+NYG,New York Giants,2,LB,ILB,LINEBACKER,53,ACT,Darius Muasau,00-0039829,MuasDa00,2
+NYG,New York Giants,2,LB,LB,LINEBACKER,51,ACT,Jack Kelly,00-0041102,,0
+NYG,New York Giants,2,LB,OLB,LINEBACKER,5,ACT,Kayvon Thibodeaux,00-0037611,ThibKa00,4
+NYG,New York Giants,2,LB,ILB,LINEBACKER,41,ACT,Micah McFadden,00-0037259,McFaMi01,4
+NYG,New York Giants,2,LB,OLB,LINEBACKER,46,ACT,Trace Ford,00-0040434,,1
+NYG,New York Giants,2,LB,MLB,LINEBACKER,49,ACT,Tremaine Edmunds,00-0034673,EdmuTr01,8
+NYG,New York Giants,2,LB,ILB,LINEBACKER,46,ACT,Zaire Barnes,00-0038399,BarnZa00,3
+NYG,New York Giants,2,DB,CB,SECONDARY,22,ACT,Andru Phillips,00-0039821,PhilAn02,2
+NYG,New York Giants,2,DB,FS,SECONDARY,24,ACT,Ar'Darius Washington,00-0036587,WashAr00,5
+NYG,New York Giants,2,DB,CB,SECONDARY,23,ACT,Art Green,00-0038788,GreeAr01,3
+NYG,New York Giants,2,DB,FS,SECONDARY,34,ACT,Beau Brade,00-0039241,BradBe01,2
+NYG,New York Giants,2,DB,CB,SECONDARY,12,ACT,Colton Hood,00-0041462,,0
+NYG,New York Giants,2,DB,CB,SECONDARY,2,ACT,Deonte Banks,00-0039000,BankDe00,3
+NYG,New York Giants,2,DB,FS,SECONDARY,28,ACT,Elijah Campbell,00-0034248,CampEl00,8
+NYG,New York Giants,2,DB,CB,SECONDARY,20,ACT,Greg Newsome II,00-0036996,NewsGr00,5
+NYG,New York Giants,2,DB,CB,SECONDARY,35,ACT,Jarrick Bernard-Converse,00-0038401,BernJa01,3
+NYG,New York Giants,2,DB,FS,SECONDARY,25,ACT,Jason Pinnock,00-0036502,PinnJa01,5
+NYG,New York Giants,2,DB,FS,SECONDARY,8,ACT,Jevon Holland,00-0036998,HollJe02,5
+NYG,New York Giants,2,DB,CB,SECONDARY,38,ACT,Korie Black,00-0040243,BlacKo00,1
+NYG,New York Giants,2,DB,CB,SECONDARY,31,ACT,Nic Jones,00-0038986,JoneNi00,3
+NYG,New York Giants,2,DB,CB,SECONDARY,21,ACT,Paulson Adebo,00-0036937,AdebPa00,5
+NYG,New York Giants,2,DB,SS,SECONDARY,43,ACT,Raheem Layne,00-0037468,LaynRa00,4
+NYG,New York Giants,2,DB,CB,SECONDARY,36,ACT,Rico Payton,00-0039620,PaytRi00,2
+NYG,New York Giants,2,DB,DB,SECONDARY,39,RES,Thaddeus Dixon,00-0041142,,0
+NYG,New York Giants,2,DB,SS,SECONDARY,27,ACT,Tyler Nubin,00-0039861,NubiTy00,2
+PHI,Philadelphia Eagles,2,DL,DT,DEFENSIVE FRONT,94,ACT,Byron Young,00-0038978,YounBy00,3
+PHI,Philadelphia Eagles,2,DL,DT,DEFENSIVE FRONT,96,ACT,Gabe Hall,00-0039265,,2
+PHI,Philadelphia Eagles,2,DL,DT,DEFENSIVE FRONT,98,ACT,Jalen Carter,00-0038386,CartJa05,3
+PHI,Philadelphia Eagles,2,DL,DE,DEFENSIVE FRONT,93,ACT,Joe Tryon-Shoyinka,00-0036967,TryoJo00,5
+PHI,Philadelphia Eagles,2,DL,DT,DEFENSIVE FRONT,90,ACT,Jordan Davis,00-0037073,DaviJo03,4
+PHI,Philadelphia Eagles,2,DL,DE,DEFENSIVE FRONT,,ACT,Joshua Weru,00-0040926,,0
+PHI,Philadelphia Eagles,2,DL,DT,DEFENSIVE FRONT,97,ACT,Moro Ojomo,00-0038412,OjomMo00,3
+PHI,Philadelphia Eagles,2,DL,DE,DEFENSIVE FRONT,77,ACT,Ta'Quon Graham,00-0036948,GrahTa00,5
+PHI,Philadelphia Eagles,2,DL,DT,DEFENSIVE FRONT,95,ACT,Ty Robinson,00-0040662,RobiTy02,1
+PHI,Philadelphia Eagles,2,DL,DT,DEFENSIVE FRONT,,E14,Uar Bernard,,,0
+PHI,Philadelphia Eagles,2,DL,DT,DEFENSIVE FRONT,,ACT,Zion Wilson,00-0041540,,0
+PHI,Philadelphia Eagles,2,LB,OLB,LINEBACKER,17,ACT,Arnold Ebiketie,00-0038116,EbikAr00,4
+PHI,Philadelphia Eagles,2,LB,ILB,LINEBACKER,59,ACT,Chance Campbell,00-0037312,CampCh02,4
+PHI,Philadelphia Eagles,2,LB,LB,LINEBACKER,,ACT,Deontae Lawson,00-0040922,,0
+PHI,Philadelphia Eagles,2,LB,OLB,LINEBACKER,58,ACT,Jalyx Hunt,00-0039740,HuntJa02,2
+PHI,Philadelphia Eagles,2,LB,ILB,LINEBACKER,54,ACT,Jeremiah Trotter Jr.,00-0039826,TrotJe01,2
+PHI,Philadelphia Eagles,2,LB,ILB,LINEBACKER,11,ACT,Jihaad Campbell,00-0040708,CampJi00,1
+PHI,Philadelphia Eagles,2,LB,OLB,LINEBACKER,58,ACT,Jonathan Greenard,00-0036224,GreeJo04,6
+PHI,Philadelphia Eagles,2,LB,OLB,LINEBACKER,33,ACT,Jose Ramirez,00-0039053,RamiJo00,3
+PHI,Philadelphia Eagles,2,LB,LB,LINEBACKER,,ACT,Keyshawn James-Newby,00-0040908,,0
+PHI,Philadelphia Eagles,2,LB,OLB,LINEBACKER,3,ACT,Nolan Smith,00-0039013,SmitNo02,3
+PHI,Philadelphia Eagles,2,LB,ILB,LINEBACKER,42,ACT,Smael Mondon Jr.,00-0040013,MondSm01,1
+PHI,Philadelphia Eagles,2,LB,ILB,LINEBACKER,53,ACT,Zack Baun,00-0036418,BaunZa00,6
+PHI,Philadelphia Eagles,2,DB,CB,SECONDARY,38,ACT,Ambry Thomas,00-0037008,ThomAm00,5
+PHI,Philadelphia Eagles,2,DB,FS,SECONDARY,31,ACT,Andre' Sam,00-0039267,SamxAn00,2
+PHI,Philadelphia Eagles,2,DB,SS,SECONDARY,24,ACT,Andrew Mukuba,00-0040749,MukuAn00,1
+PHI,Philadelphia Eagles,2,DB,CB,SECONDARY,49,ACT,Brandon Johnson,00-0040027,JohnBr24,1
+PHI,Philadelphia Eagles,2,DB,FS,SECONDARY,,ACT,Cole Wisniewski,00-0040905,,0
+PHI,Philadelphia Eagles,2,DB,CB,SECONDARY,33,ACT,Cooper DeJean,00-0039841,DeJeCo00,2
+PHI,Philadelphia Eagles,2,DB,SS,SECONDARY,48,ACT,J.T. Gray,00-0034116,GrayJ.00,8
+PHI,Philadelphia Eagles,2,DB,CB,SECONDARY,23,ACT,Jakorian Bennett,00-0039072,BennJa00,3
+PHI,Philadelphia Eagles,2,DB,CB,SECONDARY,32,ACT,Jonathan Jones,00-0032580,JoneJo03,10
+PHI,Philadelphia Eagles,2,DB,DB,SECONDARY,,ACT,Kapena Gushiken,00-0040928,,0
+PHI,Philadelphia Eagles,2,DB,CB,SECONDARY,7,ACT,Kelee Ringo,00-0039140,RingKe00,3
+PHI,Philadelphia Eagles,2,DB,CB,SECONDARY,22,ACT,Mac McWilliams,00-0040071,McWiMa01,1
+PHI,Philadelphia Eagles,2,DB,SS,SECONDARY,29,ACT,Marcus Epps,00-0034993,EppsMa00,7
+PHI,Philadelphia Eagles,2,DB,DB,SECONDARY,,ACT,Maximus Pulley,00-0040923,,0
+PHI,Philadelphia Eagles,2,DB,CB,SECONDARY,35,ACT,Michael Carter II,00-0036501,CartMi02,5
+PHI,Philadelphia Eagles,2,DB,CB,SECONDARY,27,ACT,Quinyon Mitchell,00-0039888,MitcQu00,2
+PHI,Philadelphia Eagles,2,DB,CB,SECONDARY,2,ACT,Riq Woolen,00-0037079,WoolTa00,4
+PHI,Philadelphia Eagles,2,DB,CB,SECONDARY,41,ACT,Tariq Castro-Fields,00-0037833,CastTa00,4
+PHI,Philadelphia Eagles,2,DB,DB,SECONDARY,,RES,Tucker Large,00-0040929,,0
+SEA,Seattle Seahawks,1,DL,DE,DEFENSIVE FRONT,93,ACT,Aidan Hubbard,00-0040972,,0
+SEA,Seattle Seahawks,1,DL,DT,DEFENSIVE FRONT,95,ACT,Brandon Pili,00-0038694,PiliBr00,3
+SEA,Seattle Seahawks,1,DL,DT,DEFENSIVE FRONT,91,ACT,Byron Murphy II,00-0039309,MurpBy01,2
+SEA,Seattle Seahawks,1,DL,DE,DEFENSIVE FRONT,56,ACT,Dante Fowler Jr.,00-0032052,FowlDa00,11
+SEA,Seattle Seahawks,1,DL,NT,DEFENSIVE FRONT,97,ACT,Deven Eastern,00-0040904,,0
+SEA,Seattle Seahawks,1,DL,DE,DEFENSIVE FRONT,70,ACT,J.R. Singleton,00-0040063,,1
+SEA,Seattle Seahawks,1,DL,DE,DEFENSIVE FRONT,56,ACT,Jalan Gaines,00-0040055,,1
+SEA,Seattle Seahawks,1,DL,NT,DEFENSIVE FRONT,90,ACT,Jarran Reed,00-0032387,ReedJa02,10
+SEA,Seattle Seahawks,1,DL,DE,DEFENSIVE FRONT,99,ACT,Leonard Williams,00-0031933,WillLe02,11
+SEA,Seattle Seahawks,1,DL,DE,DEFENSIVE FRONT,59,ACT,Marvin Jones,00-0040973,,0
+SEA,Seattle Seahawks,1,DL,DE,DEFENSIVE FRONT,94,ACT,Mike Morris,00-0038591,MorrMi00,3
+SEA,Seattle Seahawks,1,DL,DE,DEFENSIVE FRONT,98,ACT,Rylie Mills,00-0040647,MillRy02,1
+SEA,Seattle Seahawks,1,DL,DT,DEFENSIVE FRONT,92,ACT,Uso Seumalo,00-0040975,,0
+SEA,Seattle Seahawks,1,DL,NT,DEFENSIVE FRONT,69,ACT,Wy'Kevious Thomas,00-0040064,,1
+SEA,Seattle Seahawks,1,LB,ILB,LINEBACKER,44,ACT,Chazz Surratt,00-0037003,SurrCh00,5
+SEA,Seattle Seahawks,1,LB,OLB,LINEBACKER,57,ACT,Connor O'Toole,00-0040061,OTooCo00,1
+SEA,Seattle Seahawks,1,LB,OLB,LINEBACKER,0,ACT,DeMarcus Lawrence,00-0031411,LawrDe00,12
+SEA,Seattle Seahawks,1,LB,OLB,LINEBACKER,58,ACT,Derick Hall,00-0039047,HallDe04,3
+SEA,Seattle Seahawks,1,LB,ILB,LINEBACKER,32,ACT,Drake Thomas,00-0038922,ThomDr00,3
+SEA,Seattle Seahawks,1,LB,ILB,LINEBACKER,13,ACT,Ernest Jones,00-0036994,JoneEr01,5
+SEA,Seattle Seahawks,1,LB,MLB,LINEBACKER,46,ACT,Ja'Markis Weston,00-0040408,WestJa02,1
+SEA,Seattle Seahawks,1,LB,OLB,LINEBACKER,50,ACT,Jamie Sheriff,00-0039944,SherJa01,2
+SEA,Seattle Seahawks,1,LB,OLB,LINEBACKER,51,ACT,Jared Ivey,00-0040056,IveyJa00,1
+SEA,Seattle Seahawks,1,LB,ILB,LINEBACKER,52,ACT,Patrick O'Connell,00-0038764,OConPa01,3
+SEA,Seattle Seahawks,1,LB,ILB,LINEBACKER,49,ACT,Pooh Paul Jr.,00-0040588,PaulCh01,1
+SEA,Seattle Seahawks,1,LB,ILB,LINEBACKER,48,ACT,Tyrice Knight,00-0039815,KnigTy00,2
+SEA,Seattle Seahawks,1,LB,OLB,LINEBACKER,7,ACT,Uchenna Nwosu,00-0034350,NwosUc00,8
+SEA,Seattle Seahawks,1,DB,FS,SECONDARY,30,ACT,AJ Finley,00-0038866,FinlAJ00,3
+SEA,Seattle Seahawks,1,DB,CB,SECONDARY,35,ACT,Andre Fuller,00-0040903,,0
+SEA,Seattle Seahawks,1,DB,SS,SECONDARY,9,ACT,Bud Clark,00-0041463,,0
+SEA,Seattle Seahawks,1,DB,SS,SECONDARY,23,ACT,D'Anthony Bell,00-0037332,BellDA03,4
+SEA,Seattle Seahawks,1,DB,CB,SECONDARY,21,ACT,Devon Witherspoon,00-0039169,WithDe00,3
+SEA,Seattle Seahawks,1,DB,CB,SECONDARY,29,ACT,Josh Jobe,00-0037137,JobeJo00,4
+SEA,Seattle Seahawks,1,DB,SS,SECONDARY,20,ACT,Julian Love,00-0034974,LoveJu00,7
+SEA,Seattle Seahawks,1,DB,CB,SECONDARY,1,ACT,Julian Neal,00-0040873,,0
+SEA,Seattle Seahawks,1,DB,FS,SECONDARY,43,ACT,Maxen Hook,00-0040026,,1
+SEA,Seattle Seahawks,1,DB,CB,SECONDARY,37,ACT,Michael Dansby,00-0040910,,0
+SEA,Seattle Seahawks,1,DB,CB,SECONDARY,28,ACT,Nehemiah Pritchett,00-0039795,PritNe00,2
+SEA,Seattle Seahawks,1,DB,SS,SECONDARY,3,ACT,Nick Emmanwori,00-0040733,EmmaNi00,1
+SEA,Seattle Seahawks,1,DB,CB,SECONDARY,17,ACT,Noah Igbinoghene,00-0036287,IgbiNo00,6
+SEA,Seattle Seahawks,1,DB,FS,SECONDARY,24,ACT,Rodney Thomas,00-0037323,ThomRo07,4
+SEA,Seattle Seahawks,1,DB,CB,SECONDARY,34,ACT,Shemar Jean-Charles,00-0036645,JeanSh00,5
+SEA,Seattle Seahawks,1,DB,FS,SECONDARY,39,ACT,Ty Okada,00-0038765,OkadTy00,3
+SF,San Francisco 49ers,1,DL,DT,DEFENSIVE FRONT,95,ACT,Alfred Collins,00-0040721,CollAl01,1
+SF,San Francisco 49ers,1,DL,DT,DEFENSIVE FRONT,,ACT,Bryson Eason,00-0041358,,0
+SF,San Francisco 49ers,1,DL,DT,DEFENSIVE FRONT,99,ACT,CJ West,00-0040711,WestCJ00,1
+SF,San Francisco 49ers,1,DL,DE,DEFENSIVE FRONT,96,ACT,Cameron Sample,00-0036850,SampCa00,5
+SF,San Francisco 49ers,1,DL,DT,DEFENSIVE FRONT,58,ACT,Evan Anderson,00-0039696,AndeEv00,2
+SF,San Francisco 49ers,1,DL,DT,DEFENSIVE FRONT,93,RES,Gracen Halton,,,0
+SF,San Francisco 49ers,1,DL,DT,DEFENSIVE FRONT,,ACT,James Thompson,00-0041363,,0
+SF,San Francisco 49ers,1,DL,DE,DEFENSIVE FRONT,56,ACT,Keion White,00-0039148,WhitKe03,3
+SF,San Francisco 49ers,1,DL,DE,DEFENSIVE FRONT,,ACT,Mikail Kamara,00-0041360,,0
+SF,San Francisco 49ers,1,DL,DE,DEFENSIVE FRONT,98,ACT,Mykel Williams,00-0040660,WillMy00,1
+SF,San Francisco 49ers,1,DL,DE,DEFENSIVE FRONT,97,ACT,Nick Bosa,00-0035717,BosaNi00,7
+SF,San Francisco 49ers,1,DL,DT,DEFENSIVE FRONT,92,ACT,Osa Odighizuwa,00-0036942,OdigOs00,5
+SF,San Francisco 49ers,1,DL,DE,DEFENSIVE FRONT,94,RES,Romello Height,,,0
+SF,San Francisco 49ers,1,DL,DE,DEFENSIVE FRONT,91,ACT,Sam Okuayinonu,00-0037602,OkuaSa00,4
+SF,San Francisco 49ers,1,DL,DT,DEFENSIVE FRONT,55,ACT,Sebastian Valdez,00-0040560,,1
+SF,San Francisco 49ers,1,DL,DE,DEFENSIVE FRONT,69,ACT,Will Bradley-King,00-0036664,BradWi00,5
+SF,San Francisco 49ers,1,LB,OLB,LINEBACKER,50,ACT,Andrew Farmer,00-0038865,FarmAn00,3
+SF,San Francisco 49ers,1,LB,ILB,LINEBACKER,57,ACT,Dre Greenlaw,00-0034982,GreeDr00,7
+SF,San Francisco 49ers,1,LB,MLB,LINEBACKER,54,ACT,Fred Warner,00-0034815,WarnFr00,8
+SF,San Francisco 49ers,1,LB,ILB,LINEBACKER,49,ACT,Garret Wallow,00-0036844,WallGa00,5
+SF,San Francisco 49ers,1,LB,LB,LINEBACKER,53,ACT,Jaden Dugger,00-0041078,,0
+SF,San Francisco 49ers,1,LB,MLB,LINEBACKER,41,ACT,Jalen Graham,00-0038648,GrahJa02,3
+SF,San Francisco 49ers,1,LB,MLB,LINEBACKER,51,ACT,Luke Gifford,00-0035413,GiffLu00,7
+SF,San Francisco 49ers,1,LB,OLB,LINEBACKER,45,ACT,Nick Martin,00-0040135,MartNi01,1
+SF,San Francisco 49ers,1,LB,MLB,LINEBACKER,48,ACT,Tatum Bethune,00-0039435,BethTa00,2
+SF,San Francisco 49ers,1,DB,SS,SECONDARY,21,ACT,Ashtyn Davis,00-0036329,DaviAs00,6
+SF,San Francisco 49ers,1,DB,CB,SECONDARY,28,ACT,Darrell Luter Jr.,00-0038594,LuteDa00,3
+SF,San Francisco 49ers,1,DB,FS,SECONDARY,29,RES,Darrick Forrest,00-0036638,ForrDa00,5
+SF,San Francisco 49ers,1,DB,CB,SECONDARY,2,ACT,Deommodore Lenoir,00-0036563,LenoDe00,5
+SF,San Francisco 49ers,1,DB,SS,SECONDARY,40,ACT,Derrick Canteen,00-0040659,,1
+SF,San Francisco 49ers,1,DB,CB,SECONDARY,30,ACT,Eli Apple,00-0032379,ApplEl00,10
+SF,San Francisco 49ers,1,DB,CB,SECONDARY,26,ACT,Ephesians Prysock,00-0041068,,0
+SF,San Francisco 49ers,1,DB,CB,SECONDARY,24,ACT,Jack Jones,00-0038039,JoneJa10,4
+SF,San Francisco 49ers,1,DB,CB,SECONDARY,43,ACT,Jakob Robinson,00-0040559,,1
+SF,San Francisco 49ers,1,DB,DB,SECONDARY,,ACT,Jalen Stroman,00-0041362,,0
+SF,San Francisco 49ers,1,DB,SS,SECONDARY,27,ACT,Ji'Ayir Brown,00-0038554,BrowJi01,3
+SF,San Francisco 49ers,1,DB,DB,SECONDARY,,ACT,Larry Worth,00-0041406,,0
+SF,San Francisco 49ers,1,DB,FS,SECONDARY,6,ACT,Malik Mustapha,00-0039360,MustMa00,2
+SF,San Francisco 49ers,1,DB,SS,SECONDARY,36,ACT,Marques Sigle,00-0040185,SiglMa00,1
+SF,San Francisco 49ers,1,DB,CB,SECONDARY,22,ACT,Nate Hobbs,00-0036871,HobbNa00,5
+SF,San Francisco 49ers,1,DB,SS,SECONDARY,37,ACT,Patrick McMorris,00-0039881,McMoPa00,2
+SF,San Francisco 49ers,1,DB,CB,SECONDARY,0,ACT,Renardo Green,00-0039345,GreeRe00,2
+SF,San Francisco 49ers,1,DB,FS,SECONDARY,33,ACT,Siran Neal,00-0034391,NealSi00,8
+SF,San Francisco 49ers,1,DB,CB,SECONDARY,20,ACT,Upton Stout,00-0040152,StouUp00,1
+TEN,Tennessee Titans,1,DL,DT,DEFENSIVE FRONT,91,ACT,C.J. Ravenell,00-0039332,RaveCJ00,2
+TEN,Tennessee Titans,1,DL,DT,DEFENSIVE FRONT,68,ACT,Cam Horsley,00-0040517,,1
+TEN,Tennessee Titans,1,DL,DE,DEFENSIVE FRONT,58,E14,David Agoha,00-0039177,,5
+TEN,Tennessee Titans,1,DL,DE,DEFENSIVE FRONT,99,ACT,Earnest Brown IV,00-0036855,BrowEa00,5
+TEN,Tennessee Titans,1,DL,DT,DEFENSIVE FRONT,96,ACT,Jackie Marshall,00-0040892,,0
+TEN,Tennessee Titans,1,DL,DE,DEFENSIVE FRONT,57,ACT,Jacob Martin,00-0034163,MartJa02,8
+TEN,Tennessee Titans,1,DL,DT,DEFENSIVE FRONT,98,ACT,Jeffery Simmons,00-0035643,SimmJe01,7
+TEN,Tennessee Titans,1,DL,DE,DEFENSIVE FRONT,91,ACT,John Franklin-Myers,00-0034805,FranJo02,8
+TEN,Tennessee Titans,1,DL,DT,DEFENSIVE FRONT,95,ACT,Jordan Elliott,00-0036266,ElliJo02,6
+TEN,Tennessee Titans,1,DL,DE,DEFENSIVE FRONT,15,ACT,Keldric Faulk,00-0041508,,0
+TEN,Tennessee Titans,1,DL,DE,DEFENSIVE FRONT,93,ACT,Malik Herring,00-0036682,HerrMa02,5
+TEN,Tennessee Titans,1,DL,DT,DEFENSIVE FRONT,90,ACT,Solomon Thomas,00-0033870,ThomSo00,9
+TEN,Tennessee Titans,1,DL,DT,DEFENSIVE FRONT,94,ACT,Timmy Horne,00-0037585,HornTi00,4
+TEN,Tennessee Titans,1,LB,LB,LINEBACKER,53,ACT,Anthony Hill,00-0041479,,0
+TEN,Tennessee Titans,1,LB,ILB,LINEBACKER,33,ACT,Cedric Gray,00-0039858,GrayCe00,2
+TEN,Tennessee Titans,1,LB,ILB,LINEBACKER,50,ACT,Cody Barton,00-0035672,BartCo00,7
+TEN,Tennessee Titans,1,LB,ILB,LINEBACKER,54,ACT,Dorian Mausi,00-0040503,,1
+TEN,Tennessee Titans,1,LB,ILB,LINEBACKER,52,ACT,James Williams,00-0039430,WillJa15,2
+TEN,Tennessee Titans,1,LB,OLB,LINEBACKER,92,ACT,Jaylen Harrell,00-0039436,HarrJa05,2
+TEN,Tennessee Titans,1,LB,OLB,LINEBACKER,11,ACT,Jermaine Johnson II,00-0037663,JohnJe07,4
+TEN,Tennessee Titans,1,LB,LB,LINEBACKER,49,ACT,Mani Powell,00-0040920,,0
+TEN,Tennessee Titans,1,LB,OLB,LINEBACKER,44,ACT,Mohamoud Diabate,00-0038711,DiabMo00,3
+TEN,Tennessee Titans,1,LB,OLB,LINEBACKER,7,ACT,Oluwafemi Oladejo,00-0040752,OladOl00,1
+TEN,Tennessee Titans,1,LB,LB,LINEBACKER,48,ACT,Sean Brown,00-0040913,,0
+TEN,Tennessee Titans,1,LB,LB,LINEBACKER,40,ACT,Shad Banks,00-0040911,,0
+TEN,Tennessee Titans,1,LB,OLB,LINEBACKER,56,ACT,Truman Jones,00-0038514,JoneTr01,3
+TEN,Tennessee Titans,1,DB,CB,SECONDARY,24,ACT,Alontae Taylor,00-0038121,TaylAl01,4
+TEN,Tennessee Titans,1,DB,SS,SECONDARY,37,ACT,Amani Hooker,00-0035632,HookAm00,7
+TEN,Tennessee Titans,1,DB,DB,SECONDARY,31,ACT,Bishop Fitzgerald,00-0040914,,0
+TEN,Tennessee Titans,1,DB,CB,SECONDARY,18,ACT,Cordale Flott,00-0037758,FlotCo00,4
+TEN,Tennessee Titans,1,DB,SS,SECONDARY,41,ACT,Erick Hallett,00-0038620,HallEr00,3
+TEN,Tennessee Titans,1,DB,DB,SECONDARY,16,ACT,Jalen McMurray,00-0040917,,0
+TEN,Tennessee Titans,1,DB,DB,SECONDARY,35,ACT,Jeadyn Lukus,00-0040915,,0
+TEN,Tennessee Titans,1,DB,SS,SECONDARY,28,ACT,Jerrick Reed II,00-0038613,ReedJe00,3
+TEN,Tennessee Titans,1,DB,CB,SECONDARY,25,ACT,Joshua Williams,00-0038043,WillJo03,4
+TEN,Tennessee Titans,1,DB,FS,SECONDARY,30,ACT,Kendell Brooks,00-0038703,BrooKe02,3
+TEN,Tennessee Titans,1,DB,SS,SECONDARY,23,ACT,Kevin Winston Jr.,00-0040141,WinsKe02,1
+TEN,Tennessee Titans,1,DB,CB,SECONDARY,29,ACT,Keydrain Calligan,00-0040674,,1
+TEN,Tennessee Titans,1,DB,DB,SECONDARY,36,ACT,Latrell McCutchin,00-0040916,,0
+TEN,Tennessee Titans,1,DB,CB,SECONDARY,26,ACT,Marcus Harris,00-0040201,HarrMa10,1
+TEN,Tennessee Titans,1,DB,CB,SECONDARY,21,ACT,Micah Robinson,00-0040020,RobiMi01,1
+TEN,Tennessee Titans,1,DB,SS,SECONDARY,42,ACT,Sanoussi Kane,00-0039235,KaneSa00,2
+TEN,Tennessee Titans,1,DB,SS,SECONDARY,38,ACT,Tony Adams,00-0037155,AdamTo03,4

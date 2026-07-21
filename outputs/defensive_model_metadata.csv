@@ -1,0 +1,2 @@
+model_updated_date,older_weight_pct,newer_weight_pct,teams_tested,overall_mae,overall_rmse,overall_correlation,pass_mae,pass_rmse,pass_correlation,run_mae,run_rmse,run_correlation,composite_rmse,average_correlation,backtest_description,model_limitation
+2026-07-20,35,65,32,0.0586,0.0722,0.382,0.0868,0.1059,0.193,0.0463,0.0662,0.331,0.0814,0.302,2023 and 2024 defensive performance used to predict 2025,Historical defensive strength is a baseline and does not yet include 2026 personnel or coaching changes.

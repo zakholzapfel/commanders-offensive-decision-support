@@ -1,0 +1,152 @@
+opponent,opponent_name,change_type,player_name,position,position_group,previous_team,current_team,previous_2025_defensive_snaps,previous_2025_snap_share,previous_role,draft_round,overall_pick,college,review_priority,review_reason
+ARI,Arizona Cardinals,DEPARTURE,Akeem Davis-Gaither,LB,LINEBACKER,ARI,,781.0,0.682,MAJOR ROTATION DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+ARI,Arizona Cardinals,DEPARTURE,Jalen Thompson,S,SECONDARY,ARI,,980.0,0.855,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+ARI,Arizona Cardinals,VETERAN ADDITION,Andrew Wingard,DB,SECONDARY,JAX,ARI,961.0,0.878,FULL-TIME CORE DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+ARI,Arizona Cardinals,DEPARTURE,Calais Campbell,DL,DEFENSIVE FRONT,ARI,,524.0,0.457,ROTATIONAL DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+ARI,Arizona Cardinals,DEPARTURE,Dalvin Tomlinson,DL,DEFENSIVE FRONT,ARI,,555.0,0.484,ROTATIONAL DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+ARI,Arizona Cardinals,VETERAN ADDITION,Andrew Billings,DL,DEFENSIVE FRONT,CHI,ARI,511.0,0.476,ROTATIONAL DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+ARI,Arizona Cardinals,VETERAN ADDITION,Isaiah Oliver,DB,SECONDARY,NYJ,ARI,322.0,0.285,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+ARI,Arizona Cardinals,VETERAN ADDITION,Jack Gibbens,LB,LINEBACKER,NE,ARI,491.0,0.481,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+ARI,Arizona Cardinals,VETERAN ADDITION,Jonah Williams,DL,DEFENSIVE FRONT,NO,ARI,319.0,0.29,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+ARI,Arizona Cardinals,VETERAN ADDITION,Roy Lopez,DL,DEFENSIVE FRONT,DET,ARI,425.0,0.385,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+ATL,Atlanta Falcons,DEPARTURE,Kaden Elliss,LB,LINEBACKER,ATL,,1103.0,0.999,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+ATL,Atlanta Falcons,DEFENSIVE DRAFT PICK,Avieon Terrell,CB,SECONDARY,,ATL,,,ROOKIE,2,48,Clemson,MEDIUM,Defensive player selected during the first three rounds of the 2026 draft.
+ATL,Atlanta Falcons,DEPARTURE,David Onyemata,DL,DEFENSIVE FRONT,ATL,,634.0,0.574,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+ATL,Atlanta Falcons,DEPARTURE,DeAundre Alford,CB,SECONDARY,ATL,,582.0,0.527,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+ATL,Atlanta Falcons,DEPARTURE,Ruke Orhorhoro,DL,DEFENSIVE FRONT,ATL,,599.0,0.543,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+ATL,Atlanta Falcons,DEPARTURE,Arnold Ebiketie,DE,DEFENSIVE FRONT,ATL,,384.0,0.348,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+ATL,Atlanta Falcons,DEPARTURE,Leonard Floyd,DE,DEFENSIVE FRONT,ATL,,461.0,0.418,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+ATL,Atlanta Falcons,VETERAN ADDITION,Cameron Thomas,DL,DEFENSIVE FRONT,CLE,ATL,310.0,0.294,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+ATL,Atlanta Falcons,VETERAN ADDITION,Da'Shawn Hand,DL,DEFENSIVE FRONT,LAC,ATL,451.0,0.444,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+ATL,Atlanta Falcons,VETERAN ADDITION,Maason Smith,DL,DEFENSIVE FRONT,JAX,ATL,311.0,0.284,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+ATL,Atlanta Falcons,VETERAN ADDITION,Samson Ebukam,DL,DEFENSIVE FRONT,IND,ATL,415.0,0.359,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+CIN,Cincinnati Bengals,DEPARTURE,Geno Stone,S,SECONDARY,CIN,,1014.0,0.932,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+CIN,Cincinnati Bengals,VETERAN ADDITION,Bryan Cook,DB,SECONDARY,KC,CIN,857.0,0.825,FULL-TIME CORE DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+CIN,Cincinnati Bengals,VETERAN ADDITION,Dexter Lawrence,DL,DEFENSIVE FRONT,NYG,CIN,754.0,0.676,MAJOR ROTATION DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+CIN,Cincinnati Bengals,VETERAN ADDITION,Jonathan Allen,DL,DEFENSIVE FRONT,MIN,CIN,810.0,0.757,FULL-TIME CORE DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+CIN,Cincinnati Bengals,DEFENSIVE DRAFT PICK,Cashius Howell,DE,DEFENSIVE FRONT,,CIN,,,ROOKIE,2,41,Texas A&M,MEDIUM,Defensive player selected during the first three rounds of the 2026 draft.
+CIN,Cincinnati Bengals,DEPARTURE,Joseph Ossai,DE,DEFENSIVE FRONT,CIN,,616.0,0.566,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+CIN,Cincinnati Bengals,VETERAN ADDITION,Boye Mafe,LB,LINEBACKER,SEA,CIN,561.0,0.5,MAJOR ROTATION DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+CIN,Cincinnati Bengals,VETERAN ADDITION,Kyle Dugger,DB,SECONDARY,PIT,CIN,559.0,0.48,ROTATIONAL DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+CIN,Cincinnati Bengals,DEFENSIVE DRAFT PICK,Tacario Davis,CB,SECONDARY,,CIN,,,ROOKIE,3,72,Washington,LOW,Defensive player selected during the first three rounds of the 2026 draft.
+CIN,Cincinnati Bengals,DEPARTURE,Cam Taylor-Britt,CB,SECONDARY,CIN,,348.0,0.32,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+CIN,Cincinnati Bengals,DEPARTURE,Logan Wilson,LB,LINEBACKER,CIN,,362.0,0.333,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+CIN,Cincinnati Bengals,DEPARTURE,Trey Hendrickson,DE,DEFENSIVE FRONT,CIN,,285.0,0.262,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+DAL,Dallas Cowboys,DEFENSIVE DRAFT PICK,Caleb Downs,S,SECONDARY,,DAL,,,ROOKIE,1,11,Ohio St.,HIGH,Defensive player selected during the first three rounds of the 2026 draft.
+DAL,Dallas Cowboys,DEFENSIVE DRAFT PICK,Malachi Lawrence,DE,DEFENSIVE FRONT,,DAL,,,ROOKIE,1,23,Central Florida,HIGH,Defensive player selected during the first three rounds of the 2026 draft.
+DAL,Dallas Cowboys,DEPARTURE,Donovan Wilson,S,SECONDARY,DAL,,921.0,0.832,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+DAL,Dallas Cowboys,DEPARTURE,Kenneth Murray,LB,LINEBACKER,DAL,,873.0,0.789,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+DAL,Dallas Cowboys,DEPARTURE,Osa Odighizuwa,DT,DEFENSIVE FRONT,DAL,,692.0,0.625,MAJOR ROTATION DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+DAL,Dallas Cowboys,VETERAN ADDITION,Cobie Durant,DB,SECONDARY,LA,DAL,819.0,0.73,MAJOR ROTATION DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+DAL,Dallas Cowboys,VETERAN ADDITION,Dee Winters,LB,LINEBACKER,SF,DAL,993.0,0.915,FULL-TIME CORE DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+DAL,Dallas Cowboys,VETERAN ADDITION,Jalen Thompson,DB,SECONDARY,ARI,DAL,980.0,0.855,FULL-TIME CORE DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+DAL,Dallas Cowboys,VETERAN ADDITION,Rashan Gary,DL,DEFENSIVE FRONT,GB,DAL,653.0,0.583,MAJOR ROTATION DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+DAL,Dallas Cowboys,DEFENSIVE DRAFT PICK,Jaishawn Barham,DE,DEFENSIVE FRONT,,DAL,,,ROOKIE,3,92,Michigan,LOW,Defensive player selected during the first three rounds of the 2026 draft.
+DAL,Dallas Cowboys,DEPARTURE,Dante Fowler,DE,DEFENSIVE FRONT,DAL,,359.0,0.324,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+DAL,Dallas Cowboys,DEPARTURE,Jadeveon Clowney,DE,DEFENSIVE FRONT,DAL,,373.0,0.337,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+DAL,Dallas Cowboys,DEPARTURE,Kaiir Elam,CB,SECONDARY,DAL,,460.0,0.416,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+DAL,Dallas Cowboys,DEPARTURE,Solomon Thomas,DT,DEFENSIVE FRONT,DAL,,419.0,0.379,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+DAL,Dallas Cowboys,DEPARTURE,Trevon Diggs,CB,SECONDARY,DAL,,427.0,0.386,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+DAL,Dallas Cowboys,VETERAN ADDITION,Jonathan Bullard,DL,DEFENSIVE FRONT,NO,DAL,327.0,0.297,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+HOU,Houston Texans,VETERAN ADDITION,Reed Blankenship,DB,SECONDARY,PHI,HOU,1008.0,0.895,FULL-TIME CORE DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+HOU,Houston Texans,DEFENSIVE DRAFT PICK,Kayden McDonald,DT,DEFENSIVE FRONT,,HOU,,,ROOKIE,2,36,Ohio St.,MEDIUM,Defensive player selected during the first three rounds of the 2026 draft.
+HOU,Houston Texans,VETERAN ADDITION,Logan Hall,DL,DEFENSIVE FRONT,TB,HOU,610.0,0.584,MAJOR ROTATION DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+HOU,Houston Texans,DEPARTURE,Derek Barnett,DE,DEFENSIVE FRONT,HOU,,350.0,0.337,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+HOU,Houston Texans,DEPARTURE,Mario Edwards,DT,DEFENSIVE FRONT,HOU,,282.0,0.271,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+HOU,Houston Texans,DEPARTURE,Myles Bryant,CB,SECONDARY,HOU,,343.0,0.33,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+HOU,Houston Texans,DEPARTURE,Tim Settle,DT,DEFENSIVE FRONT,HOU,,383.0,0.369,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+IND,Indianapolis Colts,DEPARTURE,Nick Cross,S,SECONDARY,IND,,1111.0,0.96,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+IND,Indianapolis Colts,DEPARTURE,Zaire Franklin,LB,LINEBACKER,IND,,1112.0,0.961,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+IND,Indianapolis Colts,VETERAN ADDITION,Akeem Davis-Gaither,LB,LINEBACKER,ARI,IND,781.0,0.682,MAJOR ROTATION DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+IND,Indianapolis Colts,DEFENSIVE DRAFT PICK,CJ Allen,LB,LINEBACKER,,IND,,,ROOKIE,2,53,Georgia,MEDIUM,Defensive player selected during the first three rounds of the 2026 draft.
+IND,Indianapolis Colts,DEPARTURE,Germaine Pratt,LB,LINEBACKER,IND,,688.0,0.595,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+IND,Indianapolis Colts,DEPARTURE,Kenny Moore,CB,SECONDARY,IND,,715.0,0.618,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+IND,Indianapolis Colts,DEPARTURE,Kwity Paye,DE,DEFENSIVE FRONT,IND,,721.0,0.623,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+IND,Indianapolis Colts,VETERAN ADDITION,Colby Wooden,DL,DEFENSIVE FRONT,GB,IND,587.0,0.524,MAJOR ROTATION DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+IND,Indianapolis Colts,VETERAN ADDITION,Micheal Clemons,DL,DEFENSIVE FRONT,NYJ,IND,578.0,0.512,MAJOR ROTATION DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+IND,Indianapolis Colts,DEFENSIVE DRAFT PICK,A.J. Haulcy,S,SECONDARY,,IND,,,ROOKIE,3,78,LSU,LOW,Defensive player selected during the first three rounds of the 2026 draft.
+IND,Indianapolis Colts,DEPARTURE,Neville Gallimore,DT,DEFENSIVE FRONT,IND,,467.0,0.404,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+IND,Indianapolis Colts,DEPARTURE,Samson Ebukam,DE,DEFENSIVE FRONT,IND,,415.0,0.359,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+IND,Indianapolis Colts,DEPARTURE,Tyquan Lewis,DE,DEFENSIVE FRONT,IND,,323.0,0.279,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+IND,Indianapolis Colts,VETERAN ADDITION,Arden Key,DL,DEFENSIVE FRONT,TEN,IND,449.0,0.426,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+IND,Indianapolis Colts,VETERAN ADDITION,Cam Taylor-Britt,DB,SECONDARY,CIN,IND,348.0,0.32,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+IND,Indianapolis Colts,VETERAN ADDITION,Derrick Nnadi,DL,DEFENSIVE FRONT,KC,IND,308.0,0.296,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+IND,Indianapolis Colts,VETERAN ADDITION,Jerry Tillery,DL,DEFENSIVE FRONT,KC,IND,376.0,0.362,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+JAX,Jacksonville Jaguars,DEPARTURE,Andrew Wingard,S,SECONDARY,JAX,,961.0,0.878,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+JAX,Jacksonville Jaguars,DEPARTURE,Devin Lloyd,LB,LINEBACKER,JAX,,706.0,0.645,MAJOR ROTATION DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+JAX,Jacksonville Jaguars,VETERAN ADDITION,Ruke Orhorhoro,DL,DEFENSIVE FRONT,ATL,JAX,599.0,0.543,MAJOR ROTATION DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+JAX,Jacksonville Jaguars,DEFENSIVE DRAFT PICK,Albert Regis,DT,DEFENSIVE FRONT,,JAX,,,ROOKIE,3,81,Texas A&M,LOW,Defensive player selected during the first three rounds of the 2026 draft.
+JAX,Jacksonville Jaguars,DEFENSIVE DRAFT PICK,Jalen Huskey,S,SECONDARY,,JAX,,,ROOKIE,3,100,Maryland,LOW,Defensive player selected during the first three rounds of the 2026 draft.
+JAX,Jacksonville Jaguars,DEPARTURE,Dawuane Smoot,DE,DEFENSIVE FRONT,JAX,,450.0,0.411,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+JAX,Jacksonville Jaguars,DEPARTURE,Greg Newsome II,CB,SECONDARY,JAX,,462.0,0.422,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+LA,Los Angeles Rams,DEPARTURE,Cobie Durant,CB,SECONDARY,LA,,819.0,0.73,MAJOR ROTATION DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+LA,Los Angeles Rams,DEPARTURE,Jared Verse,LB,LINEBACKER,LA,,856.0,0.763,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+LA,Los Angeles Rams,VETERAN ADDITION,Jaylen Watson,DB,SECONDARY,KC,LA,867.0,0.834,FULL-TIME CORE DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+LA,Los Angeles Rams,VETERAN ADDITION,Myles Garrett,DL,DEFENSIVE FRONT,CLE,LA,868.0,0.823,FULL-TIME CORE DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+LA,Los Angeles Rams,VETERAN ADDITION,Trent McDuffie,DB,SECONDARY,KC,LA,688.0,0.662,MAJOR ROTATION DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+LA,Los Angeles Rams,DEPARTURE,Darious Williams,CB,SECONDARY,LA,,458.0,0.408,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+MIN,Minnesota Vikings,DEFENSIVE DRAFT PICK,Caleb Banks,DT,DEFENSIVE FRONT,,MIN,,,ROOKIE,1,18,Florida,HIGH,Defensive player selected during the first three rounds of the 2026 draft.
+MIN,Minnesota Vikings,DEPARTURE,Harrison Smith,S,SECONDARY,MIN,,793.0,0.741,MAJOR ROTATION DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+MIN,Minnesota Vikings,DEPARTURE,Jonathan Allen,DL,DEFENSIVE FRONT,MIN,,810.0,0.757,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+MIN,Minnesota Vikings,DEFENSIVE DRAFT PICK,Jake Golday,LB,LINEBACKER,,MIN,,,ROOKIE,2,51,Cincinnati,MEDIUM,Defensive player selected during the first three rounds of the 2026 draft.
+MIN,Minnesota Vikings,DEPARTURE,Javon Hargrave,DL,DEFENSIVE FRONT,MIN,,537.0,0.502,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+MIN,Minnesota Vikings,DEPARTURE,Jonathan Greenard,LB,LINEBACKER,MIN,,559.0,0.522,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+MIN,Minnesota Vikings,DEFENSIVE DRAFT PICK,Domonique Orange,DT,DEFENSIVE FRONT,,MIN,,,ROOKIE,3,82,Iowa St.,LOW,Defensive player selected during the first three rounds of the 2026 draft.
+MIN,Minnesota Vikings,DEFENSIVE DRAFT PICK,Jakobe Thomas,S,SECONDARY,,MIN,,,ROOKIE,3,98,Miami (FL),LOW,Defensive player selected during the first three rounds of the 2026 draft.
+MIN,Minnesota Vikings,VETERAN ADDITION,James Pierre,DB,SECONDARY,PIT,MIN,376.0,0.323,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+NYG,New York Giants,DEFENSIVE DRAFT PICK,Arvell Reese,LB,LINEBACKER,,NYG,,,ROOKIE,1,5,Ohio St.,HIGH,Defensive player selected during the first three rounds of the 2026 draft.
+NYG,New York Giants,DEPARTURE,Bobby Okereke,LB,LINEBACKER,NYG,,1104.0,0.99,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+NYG,New York Giants,DEPARTURE,Cordale Flott,CB,SECONDARY,NYG,,797.0,0.715,MAJOR ROTATION DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+NYG,New York Giants,DEPARTURE,Dexter Lawrence,DL,DEFENSIVE FRONT,NYG,,754.0,0.676,MAJOR ROTATION DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+NYG,New York Giants,VETERAN ADDITION,Tremaine Edmunds,LB,LINEBACKER,CHI,NYG,813.0,0.758,FULL-TIME CORE DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+NYG,New York Giants,DEFENSIVE DRAFT PICK,Colton Hood,CB,SECONDARY,,NYG,,,ROOKIE,2,37,Tennessee,MEDIUM,Defensive player selected during the first three rounds of the 2026 draft.
+NYG,New York Giants,DEPARTURE,Dane Belton,S,SECONDARY,NYG,,705.0,0.632,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+NYG,New York Giants,VETERAN ADDITION,DJ Reader,DL,DEFENSIVE FRONT,DET,NYG,583.0,0.528,MAJOR ROTATION DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+NYG,New York Giants,VETERAN ADDITION,Shelby Harris,DL,DEFENSIVE FRONT,CLE,NYG,509.0,0.482,ROTATIONAL DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+NYG,New York Giants,VETERAN ADDITION,Greg Newsome II,DB,SECONDARY,JAX,NYG,462.0,0.422,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+NYG,New York Giants,VETERAN ADDITION,Jason Pinnock,DB,SECONDARY,SF,NYG,494.0,0.455,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+PHI,Philadelphia Eagles,DEPARTURE,Reed Blankenship,S,SECONDARY,PHI,,1008.0,0.895,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+PHI,Philadelphia Eagles,VETERAN ADDITION,Riq Woolen,DB,SECONDARY,SEA,PHI,817.0,0.728,MAJOR ROTATION DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+PHI,Philadelphia Eagles,DEPARTURE,Adoree' Jackson,CB,SECONDARY,PHI,,587.0,0.521,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+PHI,Philadelphia Eagles,VETERAN ADDITION,Jonathan Greenard,LB,LINEBACKER,MIN,PHI,559.0,0.522,MAJOR ROTATION DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+PHI,Philadelphia Eagles,DEPARTURE,Jaelan Phillips,LB,LINEBACKER,PHI,,417.0,0.37,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+PHI,Philadelphia Eagles,DEPARTURE,Nakobe Dean,LB,LINEBACKER,PHI,,403.0,0.358,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+PHI,Philadelphia Eagles,VETERAN ADDITION,Arnold Ebiketie,LB,LINEBACKER,ATL,PHI,384.0,0.348,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+PHI,Philadelphia Eagles,VETERAN ADDITION,Jonathan Jones,DB,SECONDARY,WAS,PHI,484.0,0.425,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+SEA,Seattle Seahawks,DEPARTURE,Coby Bryant,S,SECONDARY,SEA,,977.0,0.871,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+SEA,Seattle Seahawks,DEPARTURE,Riq Woolen,CB,SECONDARY,SEA,,817.0,0.728,MAJOR ROTATION DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+SEA,Seattle Seahawks,DEFENSIVE DRAFT PICK,Bud Clark,S,SECONDARY,,SEA,,,ROOKIE,2,64,TCU,MEDIUM,Defensive player selected during the first three rounds of the 2026 draft.
+SEA,Seattle Seahawks,DEPARTURE,Boye Mafe,LB,LINEBACKER,SEA,,561.0,0.5,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+SEA,Seattle Seahawks,DEFENSIVE DRAFT PICK,Julian Neal,CB,SECONDARY,,SEA,,,ROOKIE,3,99,Arkansas,LOW,Defensive player selected during the first three rounds of the 2026 draft.
+SEA,Seattle Seahawks,VETERAN ADDITION,Dante Fowler Jr.,DL,DEFENSIVE FRONT,DAL,SEA,359.0,0.324,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+SEA,Seattle Seahawks,VETERAN ADDITION,Noah Igbinoghene,DB,SECONDARY,WAS,SEA,373.0,0.327,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+SF,San Francisco 49ers,DEPARTURE,Dee Winters,LB,LINEBACKER,SF,,993.0,0.915,FULL-TIME CORE DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+SF,San Francisco 49ers,VETERAN ADDITION,Jack Jones,DB,SECONDARY,MIA,SF,907.0,0.852,FULL-TIME CORE DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+SF,San Francisco 49ers,DEPARTURE,Bryce Huff,DL,DEFENSIVE FRONT,SF,,533.0,0.491,ROTATIONAL DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+SF,San Francisco 49ers,DEPARTURE,Jason Pinnock,S,SECONDARY,SF,,494.0,0.455,ROTATIONAL DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+SF,San Francisco 49ers,VETERAN ADDITION,Ashtyn Davis,DB,SECONDARY,MIA,SF,714.0,0.671,MAJOR ROTATION DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+SF,San Francisco 49ers,VETERAN ADDITION,Osa Odighizuwa,DL,DEFENSIVE FRONT,DAL,SF,692.0,0.625,MAJOR ROTATION DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+SF,San Francisco 49ers,DEFENSIVE DRAFT PICK,Romello Height,DE,DEFENSIVE FRONT,,SF,,,ROOKIE,3,70,Texas Tech,LOW,Defensive player selected during the first three rounds of the 2026 draft.
+SF,San Francisco 49ers,DEPARTURE,Jordan Elliott,DL,DEFENSIVE FRONT,SF,,463.0,0.427,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+SF,San Francisco 49ers,DEPARTURE,Kalia Davis,DL,DEFENSIVE FRONT,SF,,492.0,0.453,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+SF,San Francisco 49ers,VETERAN ADDITION,Dre Greenlaw,LB,LINEBACKER,DEN,SF,324.0,0.288,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+SF,San Francisco 49ers,VETERAN ADDITION,Nate Hobbs,DB,SECONDARY,GB,SF,358.0,0.32,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+TEN,Tennessee Titans,DEFENSIVE DRAFT PICK,Keldric Faulk,DE,DEFENSIVE FRONT,,TEN,,,ROOKIE,1,31,Auburn,HIGH,Defensive player selected during the first three rounds of the 2026 draft.
+TEN,Tennessee Titans,DEPARTURE,Darrell Baker,CB,SECONDARY,TEN,,724.0,0.688,MAJOR ROTATION DEFENDER,,,,HIGH,Top-15 2025 defender no longer listed on the current team roster.
+TEN,Tennessee Titans,VETERAN ADDITION,Alontae Taylor,DB,SECONDARY,NO,TEN,1058.0,0.962,FULL-TIME CORE DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+TEN,Tennessee Titans,VETERAN ADDITION,Cordale Flott,DB,SECONDARY,NYG,TEN,797.0,0.715,MAJOR ROTATION DEFENDER,,,,HIGH,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+TEN,Tennessee Titans,DEFENSIVE DRAFT PICK,Anthony Hill Jr.,LB,LINEBACKER,,TEN,,,ROOKIE,2,60,Texas,MEDIUM,Defensive player selected during the first three rounds of the 2026 draft.
+TEN,Tennessee Titans,DEPARTURE,Arden Key,LB,LINEBACKER,TEN,,449.0,0.426,ROTATIONAL DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+TEN,Tennessee Titans,DEPARTURE,Jalyn Armour-Davis,CB,SECONDARY,TEN,,509.0,0.483,ROTATIONAL DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+TEN,Tennessee Titans,DEPARTURE,Jihad Ward,LB,LINEBACKER,TEN,,708.0,0.672,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+TEN,Tennessee Titans,DEPARTURE,Sebastian Joseph-Day,DE,DEFENSIVE FRONT,TEN,,449.0,0.426,ROTATIONAL DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+TEN,Tennessee Titans,DEPARTURE,Xavier Woods,S,SECONDARY,TEN,,526.0,0.5,MAJOR ROTATION DEFENDER,,,,MEDIUM,Top-15 2025 defender no longer listed on the current team roster.
+TEN,Tennessee Titans,VETERAN ADDITION,Jacob Martin,DL,DEFENSIVE FRONT,WAS,TEN,700.0,0.615,MAJOR ROTATION DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+TEN,Tennessee Titans,VETERAN ADDITION,Jermaine Johnson II,LB,LINEBACKER,NYJ,TEN,679.0,0.601,MAJOR ROTATION DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+TEN,Tennessee Titans,VETERAN ADDITION,John Franklin-Myers,DL,DEFENSIVE FRONT,DEN,TEN,517.0,0.46,ROTATIONAL DEFENDER,,,,MEDIUM,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+TEN,Tennessee Titans,DEPARTURE,Dre'Mont Jones,LB,LINEBACKER,TEN,,408.0,0.387,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+TEN,Tennessee Titans,DEPARTURE,L'Jarius Sneed,CB,SECONDARY,TEN,,361.0,0.343,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+TEN,Tennessee Titans,DEPARTURE,T'Vondre Sweat,NT,DEFENSIVE FRONT,TEN,,381.0,0.362,ROTATIONAL DEFENDER,,,,LOW,Top-15 2025 defender no longer listed on the current team roster.
+TEN,Tennessee Titans,VETERAN ADDITION,Jordan Elliott,DL,DEFENSIVE FRONT,SF,TEN,463.0,0.427,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+TEN,Tennessee Titans,VETERAN ADDITION,Solomon Thomas,DL,DEFENSIVE FRONT,DAL,TEN,419.0,0.379,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.
+TEN,Tennessee Titans,VETERAN ADDITION,Tony Adams,DB,SECONDARY,NYJ,TEN,468.0,0.415,ROTATIONAL DEFENDER,,,,LOW,Veteran addition with at least 300 defensive snaps or 30% snap share in 2025.

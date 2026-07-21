@@ -1,0 +1,2 @@
+scheduled_games,unique_opponents,average_overall_difficulty_percentile,average_pass_difficulty_percentile,average_run_difficulty_percentile,average_opponent_defensive_value,average_opponent_pass_defensive_value,average_opponent_run_defensive_value,very_difficult_games,difficult_games,average_games,easy_games,very_easy_games
+17,14,0.474,0.474,0.459,-0.0059,-0.0033,-0.0088,5,2,2,2,6

@@ -1,0 +1,15 @@
+coaching_snapshot_date,opponent,opponent_name,defensive_coordinator,defensive_coordinator_status,head_coach_status,coaching_change_category,coaching_reliability_factor,coaching_notes,coaching_source
+2026-07-20,ARI,Arizona Cardinals,Nick Rallis,RETAINED,NEW HEAD COACH,DC RETAINED / NEW HC,0.95,Nick Rallis retained as defensive coordinator under new head coach Mike LaFleur.,Arizona Cardinals official coaching announcement
+2026-07-20,ATL,Atlanta Falcons,Jeff Ulbrich,RETAINED,NEW HEAD COACH,DC RETAINED / NEW HC,0.95,Jeff Ulbrich retained as defensive coordinator under new head coach Kevin Stefanski.,Atlanta Falcons official coaching announcement
+2026-07-20,CIN,Cincinnati Bengals,Al Golden,RETAINED,SAME HEAD COACH,COACHING CONTINUITY,1.00,Al Golden returns for his second season as defensive coordinator.,Cincinnati Bengals official coaching roster
+2026-07-20,DAL,Dallas Cowboys,Christian Parker,NEW,SAME HEAD COACH,NEW DC / SAME HC,0.90,Christian Parker replaced Matt Eberflus as defensive coordinator.,Dallas Cowboys official coaching announcement
+2026-07-20,HOU,Houston Texans,Matt Burke,RETAINED,SAME HEAD COACH,COACHING CONTINUITY,1.00,Matt Burke returns as defensive coordinator.,Houston Texans official coaching roster
+2026-07-20,IND,Indianapolis Colts,Lou Anarumo,RETAINED,SAME HEAD COACH,COACHING CONTINUITY,1.00,Lou Anarumo returns as defensive coordinator.,Indianapolis Colts official coaching roster
+2026-07-20,JAX,Jacksonville Jaguars,Anthony Campanile,RETAINED,SAME HEAD COACH,COACHING CONTINUITY,1.00,Anthony Campanile returns for his second season as defensive coordinator.,Jacksonville Jaguars official coaching announcement
+2026-07-20,LA,Los Angeles Rams,Chris Shula,RETAINED,SAME HEAD COACH,COACHING CONTINUITY,1.00,Chris Shula returns for his third season as defensive coordinator.,Los Angeles Rams official coaching roster
+2026-07-20,MIN,Minnesota Vikings,Brian Flores,RETAINED,SAME HEAD COACH,COACHING CONTINUITY,1.00,Brian Flores returns after signing a contract extension.,Minnesota Vikings official coaching announcement
+2026-07-20,NYG,New York Giants,Dennard Wilson,NEW,NEW HEAD COACH,NEW DC / NEW HC,0.85,Dennard Wilson joined new head coach John Harbaugh as defensive coordinator.,New York Giants official coaching announcement
+2026-07-20,PHI,Philadelphia Eagles,Vic Fangio,RETAINED,SAME HEAD COACH,COACHING CONTINUITY,1.00,Vic Fangio returns for his third season as defensive coordinator.,Philadelphia Eagles official coaching roster
+2026-07-20,SEA,Seattle Seahawks,Aden Durde,RETAINED,SAME HEAD COACH,COACHING CONTINUITY,1.00,Aden Durde returns as defensive coordinator.,Seattle Seahawks official coaching announcement
+2026-07-20,SF,San Francisco 49ers,Raheem Morris,NEW,SAME HEAD COACH,NEW DC / SAME HC,0.90,Raheem Morris replaced Robert Saleh as defensive coordinator.,San Francisco 49ers official coaching announcement
+2026-07-20,TEN,Tennessee Titans,Gus Bradley,NEW,NEW HEAD COACH,NEW DC / NEW HC,0.85,Gus Bradley joined new head coach Robert Saleh as defensive coordinator.,Tennessee Titans official coaching announcement

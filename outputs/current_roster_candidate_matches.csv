@@ -1,0 +1,30 @@
+roster_snapshot_date,full_name,position,expected_pbp_name,experience_years,is_rookie,identity_note,player_id,matched_pbp_name,first_season_seen,last_season_seen,games_seen,washington_games_seen,passer_events,rusher_events,receiver_events
+2026-07-20,Athan Kaliakmanis,QB,,0,true,2026 rookie; no NFL regular-season sample,,,,,0,0,0,0,0
+2026-07-20,Jayden Daniels,QB,J.Daniels,3,false,Expected NFLverse match,00-0039910,J.Daniels,2024,2025,24,24,732,192,0
+2026-07-20,Marcus Mariota,QB,M.Mariota,12,false,Expected NFLverse match,00-0032268,M.Mariota,2024,2025,13,13,291,60,0
+2026-07-20,Sam Hartman,QB,S.Hartman,1,false,May have no regular-season offensive sample,,,,,0,0,0,0,0
+2026-07-20,Jacory Croskey-Merritt,RB,J.Croskey-Merritt,2,false,Expected NFLverse match,00-0040242,J.Croskey-Merritt,2025,2025,17,17,0,176,13
+2026-07-20,Jeremy McNichols,RB,J.McNichols,6,false,Expected NFLverse match,00-0033955,J.McNichols,2024,2025,30,30,0,101,44
+2026-07-20,Jerome Ford,RB,J.Ford,5,false,Expected NFLverse match,00-0037267,J.Ford,2024,2025,27,0,0,128,75
+2026-07-20,Kaytron Allen,RB,,0,true,2026 rookie; no NFL regular-season sample,,,,,0,0,0,0,0
+2026-07-20,Rachaad White,RB,R.White,5,false,Expected NFLverse match,00-0037256,R.White,2024,2025,32,0,0,277,102
+2026-07-20,Robert Henry Jr.,RB,,0,true,2026 rookie; no NFL regular-season sample,,,,,0,0,0,0,0
+2026-07-20,Anthony Firkser,TE,A.Firkser,8,false,Expected NFLverse match,00-0033455,A.Firkser,2025,2025,5,0,0,0,10
+2026-07-20,Ben Sinnott,TE,B.Sinnott,3,false,Expected NFLverse match,00-0039912,B.Sinnott,2024,2025,12,12,0,0,18
+2026-07-20,Chig Okonkwo,TE,C.Okonkwo,5,false,Expected NFLverse match,00-0037809,C.Okonkwo,2024,2025,33,0,0,1,150
+2026-07-20,Colson Yankoff,TE,C.Yankoff,3,false,May have no regular-season offensive sample,00-0039686,C.Yankoff,2025,2025,3,3,0,0,3
+2026-07-20,John Bates,TE,J.Bates,6,false,Expected NFLverse match,00-0036628,J.Bates,2024,2025,19,19,0,0,29
+2026-07-20,Lawrence Cager,TE,L.Cager,4,false,Expected NFLverse match,,,,,0,0,0,0,0
+2026-07-20,Quentin Moore,TE,,0,true,2026 rookie; no NFL regular-season sample,,,,,0,0,0,0,0
+2026-07-20,Antonio Williams,WR,,0,true,2026 rookie; no NFL regular-season sample,,,,,0,0,0,0,0
+2026-07-20,Chris Hilton Jr.,WR,,0,true,2026 rookie; no NFL regular-season sample,,,,,0,0,0,0,0
+2026-07-20,Dyami Brown,WR,D.Brown,6,false,Expected NFLverse match,00-0036626,D.Brown,2024,2025,26,15,1,9,77
+2026-07-20,Ja'Corey Brooks,WR,,1,false,First-year player; no verified 2024-2025 NFL offensive sample,,,,,0,0,0,0,0
+2026-07-20,Jacoby Jones,WR,,1,false,Manual identity review required,,,,,0,0,0,0,0
+2026-07-20,Jaden Bradley,WR,,0,true,2026 rookie; no NFL regular-season sample,,,,,0,0,0,0,0
+2026-07-20,Jaylin Lane,WR,J.Lane,2,false,Expected NFLverse match,00-0040164,J.Lane,2025,2025,13,13,0,1,32
+2026-07-20,Luke McCaffrey,WR,L.McCaffrey,3,false,Expected NFLverse match,00-0039355,L.McCaffrey,2024,2025,19,19,0,0,40
+2026-07-20,Nick Nash,WR,N.Nash,1,false,May have no regular-season offensive sample,,,,,0,0,0,0,0
+2026-07-20,Terry McLaurin,WR,T.McLaurin,8,false,Expected NFLverse match,00-0035659,T.McLaurin,2024,2025,27,27,0,2,178
+2026-07-20,Treylon Burks,WR,T.Burks,5,false,Expected NFLverse match,00-0037742,T.Burks,2024,2025,13,8,1,2,30
+2026-07-20,Van Jefferson,WR,V.Jefferson,7,false,Expected NFLverse match,00-0036415,V.Jefferson,2024,2025,29,0,0,0,92

@@ -1,0 +1,30 @@
+roster_snapshot_date,full_name,position,expected_pbp_name,experience_years,is_rookie,identity_note,candidate_player_ids,identity_match_status
+2026-07-20,Athan Kaliakmanis,QB,,0,true,2026 rookie; no NFL regular-season sample,0,ROOKIE - NO NFL MATCH EXPECTED
+2026-07-20,Jayden Daniels,QB,J.Daniels,3,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Marcus Mariota,QB,M.Mariota,12,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Sam Hartman,QB,S.Hartman,1,false,May have no regular-season offensive sample,0,NO MATCH FOUND
+2026-07-20,Jacory Croskey-Merritt,RB,J.Croskey-Merritt,2,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Jeremy McNichols,RB,J.McNichols,6,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Jerome Ford,RB,J.Ford,5,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Kaytron Allen,RB,,0,true,2026 rookie; no NFL regular-season sample,0,ROOKIE - NO NFL MATCH EXPECTED
+2026-07-20,Rachaad White,RB,R.White,5,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Robert Henry Jr.,RB,,0,true,2026 rookie; no NFL regular-season sample,0,ROOKIE - NO NFL MATCH EXPECTED
+2026-07-20,Anthony Firkser,TE,A.Firkser,8,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Ben Sinnott,TE,B.Sinnott,3,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Chig Okonkwo,TE,C.Okonkwo,5,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Colson Yankoff,TE,C.Yankoff,3,false,May have no regular-season offensive sample,1,UNIQUE MATCH
+2026-07-20,John Bates,TE,J.Bates,6,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Lawrence Cager,TE,L.Cager,4,false,Expected NFLverse match,0,NO MATCH FOUND
+2026-07-20,Quentin Moore,TE,,0,true,2026 rookie; no NFL regular-season sample,0,ROOKIE - NO NFL MATCH EXPECTED
+2026-07-20,Antonio Williams,WR,,0,true,2026 rookie; no NFL regular-season sample,0,ROOKIE - NO NFL MATCH EXPECTED
+2026-07-20,Chris Hilton Jr.,WR,,0,true,2026 rookie; no NFL regular-season sample,0,ROOKIE - NO NFL MATCH EXPECTED
+2026-07-20,Dyami Brown,WR,D.Brown,6,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Ja'Corey Brooks,WR,,1,false,First-year player; no verified 2024-2025 NFL offensive sample,0,MANUAL IDENTITY REVIEW REQUIRED
+2026-07-20,Jacoby Jones,WR,,1,false,Manual identity review required,0,MANUAL IDENTITY REVIEW REQUIRED
+2026-07-20,Jaden Bradley,WR,,0,true,2026 rookie; no NFL regular-season sample,0,ROOKIE - NO NFL MATCH EXPECTED
+2026-07-20,Jaylin Lane,WR,J.Lane,2,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Luke McCaffrey,WR,L.McCaffrey,3,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Nick Nash,WR,N.Nash,1,false,May have no regular-season offensive sample,0,NO MATCH FOUND
+2026-07-20,Terry McLaurin,WR,T.McLaurin,8,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Treylon Burks,WR,T.Burks,5,false,Expected NFLverse match,1,UNIQUE MATCH
+2026-07-20,Van Jefferson,WR,V.Jefferson,7,false,Expected NFLverse match,1,UNIQUE MATCH

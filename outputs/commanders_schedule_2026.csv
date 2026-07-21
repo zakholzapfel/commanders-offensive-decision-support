@@ -1,0 +1,19 @@
+schedule_snapshot_date,week,game_date,date_status,opponent,opponent_name,site_type,venue,kickoff_time,international_game,divisional_game
+2026-07-20,1,2026-09-13,CONFIRMED,PHI,Philadelphia Eagles,AWAY,Lincoln Financial Field,4:25 PM ET,false,true
+2026-07-20,2,2026-09-20,CONFIRMED,DAL,Dallas Cowboys,AWAY,AT&T Stadium,4:25 PM ET,false,true
+2026-07-20,3,2026-09-27,CONFIRMED,SEA,Seattle Seahawks,HOME,Northwest Stadium,1:00 PM ET,false,false
+2026-07-20,4,2026-10-04,CONFIRMED,IND,Indianapolis Colts,NEUTRAL,Tottenham Hotspur Stadium,9:30 AM ET,true,false
+2026-07-20,5,2026-10-11,CONFIRMED,NYG,New York Giants,HOME,Northwest Stadium,1:00 PM ET,false,true
+2026-07-20,6,2026-10-19,CONFIRMED,SF,San Francisco 49ers,AWAY,Levi's Stadium,8:15 PM ET,false,false
+2026-07-20,7,,BYE,,Bye Week,BYE,,,false,false
+2026-07-20,8,2026-11-01,CONFIRMED,PHI,Philadelphia Eagles,HOME,Northwest Stadium,8:20 PM ET,false,true
+2026-07-20,9,2026-11-08,CONFIRMED,LA,Los Angeles Rams,HOME,Northwest Stadium,1:00 PM ET,false,false
+2026-07-20,10,2026-11-12,CONFIRMED,NYG,New York Giants,AWAY,MetLife Stadium,8:15 PM ET,false,true
+2026-07-20,11,2026-11-23,CONFIRMED,CIN,Cincinnati Bengals,HOME,Northwest Stadium,8:15 PM ET,false,false
+2026-07-20,12,2026-11-29,CONFIRMED,ARI,Arizona Cardinals,AWAY,State Farm Stadium,4:25 PM ET,false,false
+2026-07-20,13,2026-12-06,CONFIRMED,TEN,Tennessee Titans,AWAY,Nissan Stadium,1:00 PM ET,false,false
+2026-07-20,14,2026-12-13,CONFIRMED,HOU,Houston Texans,HOME,Northwest Stadium,1:00 PM ET,false,false
+2026-07-20,15,2026-12-20,CONFIRMED,ATL,Atlanta Falcons,HOME,Northwest Stadium,1:00 PM ET,false,false
+2026-07-20,16,,DECEMBER 26 OR 27,MIN,Minnesota Vikings,AWAY,U.S. Bank Stadium,TBD,false,false
+2026-07-20,17,,"JANUARY 2 OR 3, 2027",JAX,Jacksonville Jaguars,AWAY,EverBank Stadium,TBD,false,false
+2026-07-20,18,,DATE TBD,DAL,Dallas Cowboys,HOME,Northwest Stadium,TBD,false,true

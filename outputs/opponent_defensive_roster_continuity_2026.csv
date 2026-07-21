@@ -1,0 +1,15 @@
+opponent,opponent_name,scheduled_games,current_defenders_listed,returning_defenders,returning_defensive_snaps,total_2025_player_defensive_snaps,returning_defensive_snap_share,returning_top_15_defenders,departed_top_15_defenders,returning_core_defenders,departed_core_defenders,departed_top_15_defensive_snaps,current_new_defenders,veteran_additions_with_2025_sample,rookie_or_no_experience_additions,incoming_2025_defensive_snaps,continuity_label
+HOU,Houston Texans,1,43,22,9194.0,11424.0,0.805,11,4,5,0,1358.0,21,8,8,2032.0,VERY HIGH CONTINUITY
+LA,Los Angeles Rams,1,41,19,9785.0,12342.0,0.793,12,3,4,1,2133.0,22,5,11,2511.0,HIGH CONTINUITY
+SEA,Seattle Seahawks,1,43,23,9379.0,12344.0,0.76,12,3,1,1,2355.0,20,3,8,882.0,HIGH CONTINUITY
+ARI,Arizona Cardinals,1,44,24,9502.0,12605.0,0.754,11,4,1,1,2840.0,20,7,7,3037.0,HIGH CONTINUITY
+MIN,Minnesota Vikings,1,42,20,8749.0,11771.0,0.743,11,4,4,1,2699.0,22,3,16,544.0,HIGH CONTINUITY
+CIN,Cincinnati Bengals,1,42,24,8886.0,11973.0,0.742,10,5,3,1,2625.0,18,7,7,3697.0,HIGH CONTINUITY
+PHI,Philadelphia Eagles,2,42,22,9033.0,12383.0,0.729,11,4,3,1,2415.0,20,6,9,2412.0,HIGH CONTINUITY
+JAX,Jacksonville Jaguars,1,43,21,8069.0,12048.0,0.67,11,4,2,1,2579.0,22,4,12,685.0,HIGH CONTINUITY
+SF,San Francisco 49ers,1,44,20,7864.0,11934.0,0.659,10,5,2,1,2975.0,24,6,9,3229.0,HIGH CONTINUITY
+NYG,New York Giants,2,43,20,7910.0,12268.0,0.645,11,4,2,1,3360.0,23,14,7,3501.0,MODERATE CONTINUITY
+ATL,Atlanta Falcons,1,45,18,7558.0,12142.0,0.622,9,6,3,1,3763.0,27,11,8,2439.0,MODERATE CONTINUITY
+DAL,Dallas Cowboys,2,43,21,6567.0,12179.0,0.539,7,8,0,2,4524.0,22,10,9,4503.0,MODERATE CONTINUITY
+IND,Indianapolis Colts,1,42,17,6134.0,12729.0,0.482,7,8,1,2,5552.0,25,9,13,3740.0,LOW CONTINUITY
+TEN,Tennessee Titans,1,43,17,5537.0,11584.0,0.478,6,9,3,0,4515.0,26,11,10,5421.0,LOW CONTINUITY

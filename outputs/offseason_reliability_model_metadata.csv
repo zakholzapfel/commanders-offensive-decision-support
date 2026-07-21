@@ -1,0 +1,5 @@
+model_component,formula,rationale,was_backtested
+ROSTER RELIABILITY,0.70 + (0.30 * returning defensive snap share),Historical ratings retain a 70% floor and receive more weight when more of the prior defense returns.,false
+COACHING RELIABILITY,1.00 continuity; 0.95 retained DC/new HC; 0.90 new DC/same HC; 0.85 new DC/new HC,A coaching change reduces confidence in the prior defensive identity without assuming the change is positive or negative.,false
+COMBINED RELIABILITY,roster reliability multiplied by coaching reliability,The combined factor shrinks historical defensive value toward league average when the current defense differs from the historical unit.,false
+HISTORICAL SEASON WEIGHTS,2024 = 35%; 2025 = 65%,These weights were selected through the 2023-2025 defensive backtest.,true

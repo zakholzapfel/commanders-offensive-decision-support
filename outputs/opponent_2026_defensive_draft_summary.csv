@@ -1,0 +1,15 @@
+opponent,opponent_name,defensive_draft_picks,first_round_defensive_picks,top_three_round_defensive_picks,defensive_draft_capital_score
+DAL,Dallas Cowboys,5,2,3,21.0
+MIN,Minnesota Vikings,5,1,4,18.8
+NYG,New York Giants,4,1,2,13.1
+TEN,Tennessee Titans,3,1,2,12.3
+IND,Indianapolis Colts,5,0,2,11.6
+JAX,Jacksonville Jaguars,5,0,2,9.0
+SEA,Seattle Seahawks,5,0,2,9.0
+HOU,Houston Texans,4,0,1,8.3
+SF,San Francisco 49ers,4,0,1,8.3
+ATL,Atlanta Falcons,4,0,1,8.1
+CIN,Cincinnati Bengals,3,0,2,8.0
+ARI,Arizona Cardinals,2,0,0,2.8
+PHI,Philadelphia Eagles,3,0,0,1.5
+LA,Los Angeles Rams,1,0,0,0.5

@@ -1,0 +1,10 @@
+model_component,model_setting,explanation
+PRIMARY QUARTERBACK SAMPLE,DANIELS - AVAILABLE,"Uses plays from games where Daniels was available, including carefully identified return-from-injury games."
+SITUATIONAL SAMPLE SHRINKAGE,Washington weight capped at 85%,Small Washington samples are blended heavily with league-average performance. Even large samples retain at least 15% league influence.
+SITUATIONAL PLAY PRIOR,40 plays,Washington play evidence is weighted using plays divided by plays plus 40.
+SITUATIONAL GAME REQUIREMENT,6 games,The evidence weight is reduced when a result comes from fewer than six distinct games.
+OVERALL PLAY PRIOR,100 plays,Overall team pass and run performance uses a larger 100-play shrinkage prior.
+OPPONENT ADJUSTMENT,Subtract reliability-adjusted defensive EPA value,A stronger defense lowers expected offensive EPA; a weaker defense raises expected offensive EPA.
+STRONG PLAY-CALL EDGE,Absolute projected EPA difference of at least 0.120,Used for STRONG PASS EDGE or STRONG RUN EDGE.
+MODERATE PLAY-CALL EDGE,Absolute projected EPA difference of at least 0.050,Used for PASS LEAN or RUN LEAN.
+MODEL LIMITATION,Decision support rather than causal proof,"Historical play results do not prove that changing the play call would cause the same outcome. Formation, personnel, blocking, coverage and play design remain important."

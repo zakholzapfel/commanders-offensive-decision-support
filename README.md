@@ -6,7 +6,7 @@ This project analyzes Washington Commanders offensive performance under the curr
 
 ## Live Dashboard
 
-The public Streamlit dashboard link will be added here after deployment.
+https://commanders-offensive-decision-support.streamlit.app/
 
 ## Project Overview
 
